@@ -135,7 +135,16 @@ window.STORIES = [
       bold: `Cap punt cec clar.`,
       text: `Dels 11 mitjans que seguim, vuit contrasten el CIS amb la resta d'enquestes, i a banda i banda surt la majoria de PP i Vox. La diferència és d'enfocament: tres dels cinc conservadors estatals en qüestionen la fiabilitat i dos citen la militància de Tezanos; Ara i elDiario.es també hi posen reserves de mètode. L'únic buit és menor: la veda l'expliquen elDiario.es i El Nacional, i entre els conservadors només en parla El Debate, per denunciar que un càrrec del PSOE la burla.`
     },
-    destaca: ["Xifres del CIS", "Contrast amb altres enquestes", "Majoria PP-Vox", "Escons", "Fiabilitat i mètode del CIS", "Militància de Tezanos", "Veda d'enquestes", "PSOE a l'alça"],
+    // Dot grid: [aspect, progressistes (de 2), catalans (de 2), conservadors (de 5)]
+    grid: {
+      denoms: [2, 2, 5],
+      rows: [
+        ["Xifres del CIS", 2, 1, 4], ["Contrast amb altres enquestes", 2, 1, 4], ["Majoria PP-Vox", 2, 1, 4],
+        ["Escons", 1, 1, 3], ["Fiabilitat i mètode del CIS", 1, 1, 3], ["Militància de Tezanos", 0, 0, 2],
+        ["Veda d'enquestes", 1, 1, 1], ["PSOE a l'alça", 1, 0, 2]
+      ],
+      note: `Punt més gran = més mitjans del grup posen l'aspecte en primer pla. Demócrata i Vozpópuli, sense adscripció, no hi surten: tots dos destaquen el contrast amb altres enquestes i la majoria de PP i Vox.`
+    },
     noQuadra: [
       `<b>Avantatge del PSOE al CIS.</b> 7,8 punts al macrosondeig del 12 de novembre (33,3% davant de 25,5%) i 9,7 al baròmetre del 23 (34,4% davant de 24,7%), que elDiario.es titula «casi diez» i OKDiario i El Debate, 10. El subtítol d'OKDiario dona el PSOE al 34,7%.`,
       `<b>Escons de PP i Vox, segons qui.</b> El CIS, 171 com a màxim (Ara); Sigma Dos, 183-194, i 40dB, 187 (Público); Celeste-Tel, 191 (Demócrata); el model d'Ara, 191; SocioMétrica, 197 amb UPN (El Español). La majoria absoluta és 176.`,
@@ -182,7 +191,16 @@ window.STORIES = [
       bold: `Les paraules i els plans de Puigdemont, gairebé només d'un costat.`,
       text: `Dels 15 mitjans que seguim, sis dels set catalans i progressistes estatals en citen el «sense demanar perdó» i sis, la conferència del 17 de desembre sobre l'estratègia independentista. Dels quatre conservadors estatals, només El Español recull totes dues coses; els altres tres se centren a valorar el retorn: l'amnistia amortitzada, la rebuda d'Illa o els delictes esborrats.`
     },
-    destaca: ["Pla del retorn", "«Sense demanar perdó»", "Amnistia com a victòria", "Rebuda institucional", "Estratègia independentista (17-D)", "Reaccions de partits", "Lectura electoral", "Crítica a l'amnistia"],
+    // Dot grid: [aspect, progressistes (de 2), catalans (de 5), conservadors (de 4)]
+    grid: {
+      denoms: [2, 5, 4],
+      rows: [
+        ["Pla del retorn", 2, 5, 3], ["«Sense demanar perdó»", 1, 5, 1], ["Amnistia com a victòria", 1, 4, 1],
+        ["Rebuda institucional", 2, 3, 2], ["Estratègia independentista (17-D)", 2, 4, 1], ["Reaccions de partits", 1, 2, 1],
+        ["Lectura electoral", 1, 2, 2], ["Crítica a l'amnistia", 1, 0, 1]
+      ],
+      note: `Punt més gran = més mitjans del grup posen l'aspecte en primer pla. Demócrata, Diari de Tarragona, Segre i Vozpópuli, sense adscripció, no hi surten: el pla del retorn surt en tres dels quatre i la lectura electoral, en dos.`
+    },
     noQuadra: [
       `<b>Temps d'exili.</b> 3.315 dies segons el seu propi recompte, que reprenen VilaWeb, El Español i elDiario.es; Público en compta nou anys i un mes des del 31 d'octubre del 2017, i Nació, Segre, Vozpópuli i Ara, nou anys.`,
       `<b>Ple al Parlament.</b> Nació i Segre parlen del ple del 15 i 16 de desembre; El Nacional diu que prendrà possessió de l'escó el 15, i Ara situa el 16 una sessió de control en què no replicarà el govern d'Illa.`,
