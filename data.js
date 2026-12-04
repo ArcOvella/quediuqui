@@ -4,7 +4,6 @@
 window.STORIES = [
   {
     id: "S00",
-    status: "Esborrany",
     date: "11–13 nov",
     dateLong: "11 nov 2026",
     tags: ["Treball i vagues", "Habitatge", "Eleccions 29N"],
@@ -110,7 +109,6 @@ window.STORIES = [
 
   {
     id: "S01",
-    status: "Esborrany",
     date: "12–26 nov",
     dateLong: "12–26 nov 2026",
     tags: ["Eleccions 29N"],
@@ -166,7 +164,6 @@ window.STORIES = [
 
   {
     id: "S03",
-    status: "Esborrany",
     date: "2–27 nov",
     dateLong: "2–27 nov 2026",
     tags: ["Política catalana", "Justícia", "Eleccions 29N"],

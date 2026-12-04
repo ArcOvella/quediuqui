@@ -43,7 +43,7 @@
     var shown = stories.filter(function (s) { return topic === "all" || s.tags.indexOf(topic) >= 0; });
     var cards = shown.map(function (s) {
       return '<a class="card" href="#/' + s.id + '"><div class="card-in">' +
-        '<div class="pills"><span class="draft">' + s.status + "</span>" + pills(s.tags) + '<span class="pill-date">' + s.date + "</span></div>" +
+        '<div class="pills">' + pills(s.tags) + '<span class="pill-date">' + s.date + "</span></div>" +
         '<div class="card-title">' + esc(s.headline) + "</div>" +
         '<div class="card-sum">' + esc(firstSentence(s.lead)) + "</div>" +
         '<div class="card-bar">' + bar(s.groups, "s") + '<div class="cov">' + s.outletsTotal + " mitjans comparats</div></div>" +
@@ -72,6 +72,7 @@
   var SOURCED = "Què diuen les fonts · atribuït";
 
   function whoSection(s) {
+    if (!(s.groups && s.groups.length)) return "";
     var rows = s.groups.map(function (g) {
       return '<div class="who"><div class="sq g-' + g.key + '"></div><div><div class="name">' + g.name + " · " + g.n + "</div>" +
         '<div class="outs">' + esc(g.outlets) + "</div>" +
@@ -83,11 +84,13 @@
   }
 
   function blindSection(s) {
+    if (!s.puntCec) return "";
     return '<section class="sec"><div class="blind"><div class="blind-h"><h2>QUÈ NO ES DIU</h2><span class="tag-o">' + OPINION + "</span></div>" +
       '<div class="b">' + s.puntCec.bold + '</div><div class="p">' + s.puntCec.text + "</div></div></section>";
   }
 
   function gridSection(s) {
+    if (!s.grid && !(s.destaca && s.destaca.length)) return "";
     if (s.grid) {
       var d = s.grid.denoms, keys = ["pe", "cat", "ce"];
       var cell = function (n, den, key) {
@@ -144,17 +147,20 @@
   }
 
   function noQuadraSection(s) {
+    if (!s.rich && !(s.noQuadra && s.noQuadra.length)) return "";
     var body = s.rich ? richNoQuadra(s.rich)
       : '<div class="box txt">' + s.noQuadra.map(function (t) { return "<div>" + t + "</div>"; }).join("") + "</div>";
     return '<section class="sec">' + secHead("QUÈ NO QUADRA", SOURCED) + body + "</section>";
   }
 
   function coincideixenSection(s) {
+    if (!(s.coincideixen && s.coincideixen.length)) return "";
     return '<section class="sec">' + secHead("En què coincideixen", SOURCED) +
       '<div class="box txt">' + s.coincideixen.map(function (t) { return "<div>" + t + "</div>"; }).join("") + "</div></section>";
   }
 
   function askSection(s) {
+    if (!(s.preguntes && s.preguntes.length)) return "";
     return '<section class="sec"><div class="ask"><h2>QUÈ PREGUNTAR-SE</h2>' +
       s.preguntes.map(function (q, i) { return "<div><strong>" + (i + 1) + ".</strong> " + q + "</div>"; }).join("") + "</div></section>";
   }
@@ -188,7 +194,7 @@
     app.innerHTML = '<div class="wrap">' + header() +
       '<div class="notice">' + NOTICE + "</div>" +
       '<section class="head"><a class="back" href="#/">← Tots els titulars</a>' +
-      '<div class="meta"><span class="d">' + s.dateLong + " · " + s.outletsTotal + ' mitjans</span><span class="draft">' + s.status + "</span></div>" +
+      '<div class="meta"><span class="d">' + s.dateLong + " · " + s.outletsTotal + ' mitjans</span></div>' +
       "<h1>" + esc(s.headline) + '</h1><div class="pills">' + pills(s.tags) + "</div>" +
       '<p class="lead">' + esc(s.lead) + "</p></section>" +
       whoSection(s) + blindSection(s) + gridSection(s) + noQuadraSection(s) + coincideixenSection(s) + askSection(s) + daysSection(s) +
