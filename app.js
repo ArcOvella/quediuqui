@@ -1,6 +1,17 @@
 (function () {
   var app = document.getElementById("app");
-  var stories = window.STORIES;
+  /* Newest first: by the last day of coverage ("3–4 des"), then by ID. */
+  var MONTHS = ["gen", "febr", "març", "abr", "maig", "juny", "jul", "ag", "set", "oct", "nov", "des"];
+  function lastDay(s) {
+    var end = s.date.match(/(\d+) ([a-zç]+)$/);
+    var year = +s.dateLong.slice(-4), month = MONTHS.indexOf(end[2]);
+    var first = s.dateLong.match(/[a-zç]+(?= \d{4}$)/)[0];
+    if (month < MONTHS.indexOf(first)) year++; /* coverage that crosses New Year */
+    return year * 10000 + month * 100 + +end[1];
+  }
+  var stories = window.STORIES.slice().sort(function (a, b) {
+    return lastDay(b) - lastDay(a) || b.id.localeCompare(a.id);
+  });
   var topic = "all";
 
   var COLORS = { pe: "#E30613", cat: "#FFB232", ce: "#1D84CE", sa: "#9C9995" };
