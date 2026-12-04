@@ -56,7 +56,7 @@
       '<div class="ai">' + NOTICE + "</div></section>" +
       '<section class="sec"><h2 class="t">Temes</h2><div class="chips">' + chips + "</div></section>" +
       '<section class="sec"><div class="list-h"><h2 class="t">Titulars</h2><span>' + shown.length + (shown.length === 1 ? " titular" : " titulars") + "</span></div>" + cards + "</section>" +
-      '<footer class="ftr"><div>Versió de prova amb tres notícies, en esborrany.</div><div>Les etiquetes de marc són orientatives, no valoracions.</div></footer></div>';
+      '<footer class="ftr"><div>Versió de prova, en esborrany.</div><div>Les etiquetes de marc són orientatives, no valoracions.</div></footer></div>';
 
     Array.prototype.forEach.call(app.querySelectorAll(".chip"), function (b) {
       b.addEventListener("click", function () { topic = b.getAttribute("data-topic"); home(); });
