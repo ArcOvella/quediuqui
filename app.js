@@ -86,7 +86,14 @@
   function blindSection(s) {
     if (!s.puntCec) return "";
     return '<section class="sec"><div class="blind"><div class="blind-h"><h2>QUÈ NO ES DIU</h2><span class="tag-o">' + OPINION + "</span></div>" +
-      '<div class="b">' + s.puntCec.bold + '</div><div class="p">' + s.puntCec.text + "</div></div></section>";
+      blindBody(s.puntCec) + "</div></section>";
+  }
+
+  /* One blind spot is {bold, text}; several are {items: [{bold, text}, ...]}. */
+  function blindBody(p) {
+    function one(i) { return '<div class="b">' + i.bold + '</div><div class="p">' + i.text + "</div>"; }
+    if (!p.items) return one(p);
+    return "<ul>" + p.items.map(function (i) { return "<li>" + one(i) + "</li>"; }).join("") + "</ul>";
   }
 
   function gridSection(s) {
