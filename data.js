@@ -1,4 +1,4 @@
-// Stories for the site. Exported from the Newsroom Sheet by quediuqui-publish (Sheet rev 237), last run 2026-12-06: S14, S15, S16.
+// Stories for the site. Exported from the Newsroom Sheet by quediuqui-publish (Sheet rev 238), last run 2026-12-06: S14, S15, S16, S17.
 // Catalan fields at top level; Spanish in each story's `es` block (not shown by the site yet).
 // Group keys: cat = Premsa catalana, sa = Sense adscripció clara, pe = Progressistes estatals, ce = Conservadors estatals.
 window.STORIES = [
@@ -492,10 +492,6 @@ window.STORIES = [
       bold: `Els mitjans conservadors no expliquen que la decisió deixa sense arguments el tribunal català.`,
       text: `Cap dels quatre conservadors que seguim parla de la resistència d'aquest tribunal a aplicar l'amnistia, que sí que explica la majoria dels progressistes (5 de 7). Tampoc no recullen que Europa descarta el risc d'impunitat que el tribunal al·legava, un argument que surt a la majoria dels progressistes (4 de 7).`
     },
-    noQuadra: [
-      `<b>Els mitjans no coincideixen en quan el tribunal català va mantenir les preguntes.</b> La setmana passada, segons El Nacional; al setembre, segons Nació Digital.`,
-      `<b>Els mitjans no coincideixen en el càrrec de Salvadó.</b> The Objective titula amb «dos diputados ERC»; Nació Digital i Crónica Global el situen com a director general del partit.`
-    ],
     coincideixen: [
       `<b>Europa obre el camí per aplicar l'amnistia.</b> La justícia europea no admet les preguntes del tribunal català (Ara, Cadena SER, La Vanguardia, The Objective).`,
       `<b>Europa descarta que una secessió li fes perdre diners.</b> Si una part del territori se separés, deixaria de contribuir al pressupost europeu, i per això la Unió no hi perdria (Ara, VilaWeb, The Objective, Crónica Global).`,
@@ -626,10 +622,6 @@ window.STORIES = [
         bold: `Los medios conservadores no explican que la decisión deja sin argumentos al tribunal catalán.`,
         text: `Ninguno de los cuatro conservadores que seguimos habla de la resistencia de ese tribunal a aplicar la amnistía, que sí explica la mayoría de los progresistas (5 de 7). Tampoco recogen que Europa descarta el riesgo de impunidad que el tribunal alegaba, un argumento que aparece en la mayoría de los progresistas (4 de 7).`
       },
-      noQuadra: [
-        `<b>Los medios no coinciden en cuándo el tribunal catalán mantuvo las preguntas.</b> La semana pasada, según El Nacional; en septiembre, según Nació Digital.`,
-        `<b>Los medios no coinciden en el cargo de Salvadó.</b> The Objective titula con «dos diputados ERC»; Nació Digital y Crónica Global lo sitúan como director general del partido.`
-      ],
       coincideixen: [
         `<b>Europa abre el camino para aplicar la amnistía.</b> La justicia europea no admite las preguntas del tribunal catalán (Ara, Cadena SER, La Vanguardia, The Objective).`,
         `<b>Europa descarta que una secesión le hiciera perder dinero.</b> Si una parte del territorio se separara, dejaría de contribuir al presupuesto europeo, y por eso la Unión no perdería (Ara, VilaWeb, The Objective, Crónica Global).`,
@@ -690,8 +682,8 @@ window.STORIES = [
       text: `Cap dels set conservadors que seguim recull dubtes sobre la base de l'informe de la Guàrdia Civil, que sí que surten a la majoria dels progressistes (4 de 7). El desmentiment de Sánchez també surt sobretot als progressistes (4 de 7): només un conservador el recull.`
     },
     noQuadra: [
-      `<b>Els mitjans no coincideixen en quantes reunions hi va haver ni en si Sánchez hi va anar.</b> Tres, segons la lectura que fa À Punt de l'informe de la Guàrdia Civil; dues a les quals hauria pogut assistir, segons elDiario.es, que diu que no hi ha cap prova que hi anés.`,
-      `<b>Sánchez nega que l'informe contingui missatges seus.</b> Libertad Digital i À Punt diuen que l'informe de la Guàrdia Civil en cita; Sánchez, en un comunicat que recull À Punt, retreu que no n'hi ha cap.`
+      `<b>Els mitjans no coincideixen en si l'informe situa Sánchez en reunions.</b> À Punt en compta tres (Moncloa, Ferraz i un restaurant) entre les 22 seqüències de la UCO; elDiario.es, dues on el president podria haver estat, sense cap prova. Sánchez nega haver-s'hi reunit (Nació Digital).`,
+      `<b>Els mitjans no coincideixen en si l'informe inclou missatges de Sánchez.</b> Libertad Digital diu que n'hi ha de seus a Cerdán per Signal, i À Punt, que la UCO en cita; Sánchez assegura que no n'hi ha cap de seu (À Punt). Ara i Vozpópuli citen missatges d'altres investigats sobre ell.`
     ],
     coincideixen: [
       `<b>La Fiscalia vol interrogar tres investigats abans de decidir.</b> Demana al jutge Pedraz que citi a declarar Cerdán, Díez i Dolset (Ara, RTVE, El Español, Europa Press).`,
@@ -900,8 +892,8 @@ window.STORIES = [
         text: `Ninguno de los siete conservadores que seguimos recoge dudas sobre la base del informe de la Guardia Civil, que sí aparecen en la mayoría de los progresistas (4 de 7). El desmentido de Sánchez también aparece sobre todo en los progresistas (4 de 7): solo un conservador lo recoge.`
       },
       noQuadra: [
-        `<b>Los medios no coinciden en cuántas reuniones hubo ni en si Sánchez fue.</b> Tres, según la lectura que hace À Punt del informe de la Guardia Civil; dos a las que habría podido asistir, según elDiario.es, que dice que no hay ninguna prueba de que fuera.`,
-        `<b>Sánchez niega que el informe contenga mensajes suyos.</b> Libertad Digital y À Punt dicen que el informe de la Guardia Civil los cita; Sánchez, en un comunicado que recoge À Punt, reprocha que no hay ninguno.`
+        `<b>Los medios no coinciden en si el informe sitúa a Sánchez en reuniones.</b> À Punt cuenta tres (Moncloa, Ferraz y un restaurante) entre las 22 secuencias de la UCO; elDiario.es, dos donde el presidente podría haber estado, sin ninguna prueba. Sánchez niega haber ido (Nació Digital).`,
+        `<b>Los medios no coinciden en si el informe incluye mensajes de Sánchez.</b> Libertad Digital dice que hay mensajes suyos a Cerdán por Signal, y À Punt, que la UCO los cita; Sánchez asegura que no hay ninguno suyo (À Punt). Ara y Vozpópuli citan mensajes de otros investigados sobre él.`
       ],
       coincideixen: [
         `<b>La Fiscalía quiere interrogar a tres investigados antes de decidir.</b> Pide al juez Pedraz que cite a declarar a Cerdán, Díez y Dolset (Ara, RTVE, El Español, Europa Press).`,
@@ -973,7 +965,7 @@ window.STORIES = [
       ]
     },
     noQuadra: [
-      `<b>Sessió a porta tancada.</b> Huang va declarar dimarts davant la Cambra de Representants durant 11 hores, segons RTVE i El País, o 12, segons elDiario.es.`
+      `<b>Els mitjans no coincideixen en si Alice Huang és una espia.</b> elDiario.es l'anomena espia xinesa sense matisos; Ara, 3Cat i Las Provincias, presumpta o sospitosa d'espia; RTVE, El Español i El Debate atribueixen l'etiqueta al Govern de Trump o a la intel·ligència dels EUA.`
     ],
     coincideixen: [
       `<b>Contraban reconegut.</b> Huang va admetre davant del Comitè de Banca del Senat que equips amb xips de Nvidia arriben a la Xina de contraban (3Cat, elDiario.es, El Español, OKDiario).`,
@@ -1175,7 +1167,7 @@ window.STORIES = [
         ]
       },
       noQuadra: [
-        `<b>Sesión a puerta cerrada.</b> Huang declaró el martes ante la Cámara de Representantes durante 11 horas, según RTVE y El País, o 12, según elDiario.es.`
+        `<b>Los medios no coinciden en si Alice Huang es una espía.</b> elDiario.es la llama espía china sin matices; Ara, 3Cat y Las Provincias, presunta o sospechosa de espionaje; RTVE, El Español y El Debate atribuyen la etiqueta al Gobierno de Trump o a la inteligencia de EE. UU.`
       ],
       coincideixen: [
         `<b>Contrabando reconocido.</b> Huang admitió ante el Comité de Banca del Senado que equipos con chips de Nvidia llegan a China de contrabando (3Cat, elDiario.es, El Español, OKDiario).`,
