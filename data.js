@@ -1,4 +1,4 @@
-// Stories for the site. Exported from the Newsroom Sheet by quediuqui-publish (Sheet rev 209), last run 2026-12-04: S14, S15, S16, S17, S18.
+// Stories for the site. Exported from the Newsroom Sheet by quediuqui-publish (Sheet rev 237), last run 2026-12-06: S14, S15, S16.
 // Catalan fields at top level; Spanish in each story's `es` block (not shown by the site yet).
 // Group keys: cat = Premsa catalana, sa = Sense adscripció clara, pe = Progressistes estatals, ce = Conservadors estatals.
 window.STORIES = [
@@ -223,60 +223,55 @@ window.STORIES = [
     dateLong: "3 des 2026",
     tags: ["Política"],
     outletsTotal: 16,
-    headline: `PP i Vox negocien en secret: uns miren què demana Vox, altres el calendari`,
-    lead: `Feijóo i Abascal es van reunir el 2 de desembre a Madrid, tres dies després del 29N, i han pactat negociar un govern amb pressa i en secret. El comunicat és el mateix per a tothom; canvia el que s'hi afegeix: els progressistes, sobretot les exigències de Vox; els conservadors, el procés i el calendari.`,
+    headline: `PP i Vox negocien: uns miren el que demana Vox; els conservadors, el calendari`,
+    lead: `Feijóo i Abascal es van reunir el 2 de desembre a Madrid, tres dies després del 29N, i han acordat negociar un govern amb pressa i amb discreció. Tots expliquen el mateix comunicat; canvia el que hi afegeixen: els mitjans progressistes, sobretot les exigències de Vox; els conservadors, el procés i el calendari.`,
     groups: [
       {
         key: "cat",
         name: "Premsa catalana",
         n: 4,
         outlets: "3Cat, Ara, La Vanguardia, Nació Digital",
-        bold: "Què porta Vox a la taula.",
-        text: `Prioritat nacional, remigració i rebaixes d'impostos formen part del relat; un mitjà preveu un «acord de govern exprés» i repassa els pactes autonòmics entre tots dos partits (3Cat, Ara, Nació Digital).`
+        bold: "Els mitjans catalans posen el focus en les demandes de Vox.",
+        text: `Expliquen que Vox vol negociar la prioritat nacional, la remigració o la desregulació (3Cat, Ara, Nació Digital), i Ara preveu un «acord de govern exprés» amb un repàs del que han fet els pactes autonòmics entre tots dos partits.`
       },
       {
         key: "sa",
         name: "Sense adscripció clara",
         n: 4,
         outlets: "20minutos, À Punt, aldia.cat, Vozpópuli",
-        bold: "El primer pas i la discreció.",
-        text: `Vozpópuli explica la reserva com a mètode de treball; À Punt i 20minutos destaquen que no se sabrà res fins al final, i aldia.cat parla d'un govern de coalició.`
+        bold: `Els mitjans sense adscripció clara destaquen la reserva de les negociacions.`,
+        text: `Vozpópuli la presenta com un mètode de treball; À Punt i 20minutos remarquen que els acords no es faran públics fins al final, i aldia.cat parla d'un govern de coalició.`
       },
       {
         key: "pe",
         name: "Progressistes estatals",
         n: 2,
         outlets: "El País, elDiario.es",
-        bold: "El secret i les exigències prèvies.",
-        text: `elDiario.es subratlla que els dos partits volen «mantener en secreto» els equips i relaciona la reunió amb els avisos que s'havien creuat els dies abans; El País explica que el PP vol Vox dins el Govern.`
+        bold: "Els progressistes subratllen el secret i el que demana Vox.",
+        text: `Tots dos partits pacten «mantener en secreto» els equips després de dies d'avisos creuats entre Abascal i Feijóo, i Vox hi porta les seves demandes (elDiario.es); el PP vol Vox dins del govern (El País).`
       },
       {
         key: "ce",
         name: "Conservadors estatals",
         n: 6,
         outlets: `ABC, El Debate, El Español, El Mundo, Europa Press, Libertad Digital`,
-        bold: "Un procés en marxa, amb calendari.",
-        text: `El focus és la investidura al gener, els pressupostos i l'estabilitat que, segons alguns, avalen els governs autonòmics. El Español hi veu un «primer acuerdo» i recull també les línies de mínims d'Abascal.`
+        bold: `Els conservadors posen l'accent en la pressa per formar govern.`,
+        text: `Alguns hi lliguen uns pressupostos pactats; d'altres presenten els pactes autonòmics de PP i Vox com un precedent que facilita l'entesa (El Debate, Libertad Digital, Europa Press).`
       }
     ],
     puntCec: {
-      bold: `Les exigències de Vox surten sobretot d'un costat.`,
-      text: `Dels 12 mitjans progressistes i conservadors que seguim, 4 dels 5 progressistes expliquen la prioritat nacional o la remigració; dels 7 conservadors, només un (El Español).`
+      bold: `Els mitjans conservadors gairebé no expliquen què demana Vox a canvi del seu suport.`,
+      text: `Dels conservadors que seguim, només El Español recull la prioritat nacional o la remigració que Vox porta a la negociació (1 de 7), mentre que la majoria dels progressistes sí que ho fa (4 de 5).`
     },
-    noQuadra: [
-      `<b>Escons que sumen PP i Vox.</b> 184 segons El Debate, amb 132 del PP i 52 de Vox; 186 segons Libertad Digital. El Español dona 134 al PP perquè hi compta els 2 d'UPN.`,
-      `<b>Quan hi haurà acord.</b> Al desembre, segons Vox (Europa Press, Nació Digital); al gener, segons elDiario.es.`,
-      `<b>Data de la investidura.</b> Del 15 al 20 de gener, segons el president del Senat, Pedro Rollán (Ara); la segona setmana de gener com a molt aviat (Libertad Digital); passat Reis (elDiario.es). El 6 de gener s'esmenta, però es veu difícil (Nació Digital).`
-    ],
     coincideixen: [
-      `<b>Reunió a Madrid.</b> Feijóo i Abascal es van veure dimecres 2 de desembre en un hotel i ho van fer públic l'endemà (3Cat, Ara, El Debate, Europa Press).`,
-      `<b>Equips reduïts i discreció.</b> Un equip negociador treballarà el programa i els acords es faran públics quan s'acabi (3Cat, elDiario.es, ABC, El Español).`,
-      `<b>Pressa per governar.</b> L'objectiu declarat és formar un govern estable com més aviat millor (Ara, La Vanguardia, El Mundo, Europa Press).`
+      `<b>Feijóo i Abascal es van reunir en un hotel de Madrid i ho van anunciar l'endemà.</b> La trobada va ser el dimecres 2 de desembre, i l'anunci, un comunicat conjunt (3Cat, Ara, El Debate, Europa Press).`,
+      `<b>Equip reduït i discreció durant les negociacions.</b> Un grup de negociadors treballarà el programa, i els acords es faran públics quan acabin les converses (3Cat, elDiario.es, ABC, El Español).`,
+      `<b>Pressa per formar un govern estable.</b> Tots dos partits volen tancar l'acord com més aviat millor (Ara, La Vanguardia, El Mundo, Europa Press).`
     ],
     preguntes: [
-      `Si el PP necessita Vox per governar, què pot quedar fora del que s'expliqui mentre la negociació sigui secreta?`,
-      `Els pactes autonòmics entre PP i Vox, són un avís del que farà un govern estatal o un terreny diferent?`,
-      `Lligar l'acord als pressupostos dona estabilitat o ajorna les qüestions que més separen els dos partits?`
+      `Una negociació discreta pot facilitar l'acord. Com influiria l'opinió pública en el resultat final?`,
+      `Poden els pactes autonòmics entre PP i Vox anticipar el que farà un govern estatal?`,
+      `Si bé lligar l'acord als pressupostos pot facilitar la formació de govern, com gestionaran les qüestions que més separen els dos partits?`
     ],
     days: [
       {
@@ -413,52 +408,47 @@ window.STORIES = [
     es: {
       date: "3–4 dic",
       dateLong: "3 dic 2026",
-      headline: `PP y Vox negocian en secreto: unos miran qué pide Vox, otros el calendario`,
-      lead: `Feijóo y Abascal se reunieron el 2 de diciembre en Madrid, tres días después del 29N, y han pactado negociar un gobierno con prisa y en secreto. El comunicado es el mismo para todos; cambia lo que se le añade: los progresistas, sobre todo las exigencias de Vox; los conservadores, el proceso y el calendario.`,
+      headline: `PP y Vox negocian: unos miran lo que pide Vox; los conservadores, el calendario`,
+      lead: `Feijóo y Abascal se reunieron el 2 de diciembre en Madrid, tres días después del 29N, y han acordado negociar un gobierno con prisa y con discreción. Todos cuentan el mismo comunicado; cambia lo que le añaden: los medios progresistas, sobre todo las exigencias de Vox; los conservadores, el proceso y el calendario.`,
       groups: [
         {
           key: "cat",
           name: "Prensa catalana",
-          bold: "Qué lleva Vox a la mesa.",
-          text: `Prioridad nacional, remigración y rebajas de impuestos forman parte del relato; un medio prevé un «acord de govern exprés» y repasa los pactos autonómicos entre ambos partidos (3Cat, Ara, Nació Digital).`
+          bold: "Los medios catalanes ponen el foco en las demandas de Vox.",
+          text: `Explican que Vox quiere negociar la prioridad nacional, la remigración o la desregulación (3Cat, Ara, Nació Digital), y Ara prevé un «acord de govern exprés» con un repaso de lo que han hecho los pactos autonómicos entre ambos partidos.`
         },
         {
           key: "sa",
           name: "Sin adscripción clara",
-          bold: "El primer paso y la discreción.",
-          text: `Vozpópuli explica la reserva como método de trabajo; À Punt y 20minutos destacan que no se sabrá nada hasta el final, y aldia.cat habla de un gobierno de coalición.`
+          bold: `Los medios sin afiliación definida destacan la reserva de las negociaciones.`,
+          text: `Vozpópuli la presenta como un método de trabajo; À Punt y 20minutos subrayan que los acuerdos no se harán públicos hasta el final, y aldia.cat habla de un gobierno de coalición.`
         },
         {
           key: "pe",
           name: "Progresistas estatales",
-          bold: "El secreto y las exigencias previas.",
-          text: `elDiario.es subraya que ambos partidos quieren «mantener en secreto» los equipos y relaciona la reunión con los avisos cruzados de los días anteriores; El País explica que el PP quiere a Vox dentro del Gobierno.`
+          bold: "Los progresistas subrayan el secreto y lo que pide Vox.",
+          text: `Ambos partidos pactan «mantener en secreto» los equipos tras días de avisos cruzados entre Abascal y Feijóo, y Vox lleva sus demandas (elDiario.es); el PP quiere a Vox dentro del gobierno (El País).`
         },
         {
           key: "ce",
           name: "Conservadores estatales",
-          bold: "Un proceso en marcha, con calendario.",
-          text: `El foco está en la investidura en enero, los presupuestos y la estabilidad que, según algunos, avalan los gobiernos autonómicos. El Español ve un «primer acuerdo» y recoge también las líneas de mínimos de Abascal.`
+          bold: `Los conservadores ponen el acento en la prisa por formar gobierno.`,
+          text: `Algunos lo ligan a unos presupuestos pactados; otros presentan los pactos autonómicos de PP y Vox como un precedente que facilita el entendimiento (El Debate, Libertad Digital, Europa Press).`
         }
       ],
       puntCec: {
-        bold: "Las exigencias de Vox aparecen sobre todo en un lado.",
-        text: `De los 12 medios progresistas y conservadores que seguimos, 4 de los 5 progresistas explican la prioridad nacional o la remigración; de los 7 conservadores, solo uno (El Español).`
+        bold: `Los medios conservadores apenas explican qué pide Vox a cambio de su apoyo.`,
+        text: `De los conservadores que seguimos, solo El Español recoge la prioridad nacional o la remigración que Vox lleva a la negociación (1 de 7), mientras que la mayoría de los progresistas sí lo hace (4 de 5).`
       },
-      noQuadra: [
-        `<b>Escaños que suman PP y Vox.</b> 184 según El Debate, con 132 del PP y 52 de Vox; 186 según Libertad Digital. El Español da 134 al PP porque incluye los 2 de UPN.`,
-        `<b>Cuándo habrá acuerdo.</b> En diciembre, según Vox (Europa Press, Nació Digital); en enero, según elDiario.es.`,
-        `<b>Fecha de la investidura.</b> Del 15 al 20 de enero, según el presidente del Senado, Pedro Rollán (Ara); la segunda semana de enero como muy pronto (Libertad Digital); pasado Reyes (elDiario.es). El 6 de enero se menciona, pero se ve difícil (Nació Digital).`
-      ],
       coincideixen: [
-        `<b>Reunión en Madrid.</b> Feijóo y Abascal se vieron el miércoles 2 de diciembre en un hotel y lo hicieron público al día siguiente (3Cat, Ara, El Debate, Europa Press).`,
-        `<b>Equipos reducidos y discreción.</b> Un equipo negociador trabajará el programa y los acuerdos se harán públicos cuando se termine (3Cat, elDiario.es, ABC, El Español).`,
-        `<b>Prisa por gobernar.</b> El objetivo declarado es formar un gobierno estable lo antes posible (Ara, La Vanguardia, El Mundo, Europa Press).`
+        `<b>Feijóo y Abascal se reunieron en un hotel de Madrid y lo anunciaron al día siguiente.</b> El encuentro fue el miércoles 2 de diciembre, y el anuncio, un comunicado conjunto (3Cat, Ara, El Debate, Europa Press).`,
+        `<b>Equipo reducido y discreción durante las negociaciones.</b> Un grupo de negociadores trabajará el programa, y los acuerdos se harán públicos cuando acaben las conversaciones (3Cat, elDiario.es, ABC, El Español).`,
+        `<b>Prisa por formar un gobierno estable.</b> Ambos partidos quieren cerrar el acuerdo lo antes posible (Ara, La Vanguardia, El Mundo, Europa Press).`
       ],
       preguntes: [
-        `Si el PP necesita a Vox para gobernar, ¿qué puede quedar fuera de lo que se cuente mientras la negociación sea secreta?`,
-        `Los pactos autonómicos entre PP y Vox, ¿son un aviso de lo que hará un gobierno estatal o un terreno distinto?`,
-        `Ligar el acuerdo a los presupuestos, ¿da estabilidad o aplaza las cuestiones que más separan a los dos partidos?`
+        `Una negociación discreta puede facilitar el acuerdo. ¿Cómo influiría la opinión pública en el resultado final?`,
+        `¿Pueden los pactos autonómicos entre PP y Vox anticipar lo que hará un gobierno estatal?`,
+        `Aunque ligar el acuerdo a los presupuestos puede facilitar la formación de gobierno, ¿cómo gestionarán las cuestiones que más separan a los dos partidos?`
       ],
       footerOutlets: `Medios seguidos (16): 3Cat, Ara, La Vanguardia, Nació Digital; 20minutos, À Punt, aldia.cat, Vozpópuli; El País, elDiario.es; ABC, El Debate, El Español, El Mundo, Europa Press, Libertad Digital. Piezas del 3 al 4 de diciembre de 2026.`
     }
@@ -470,45 +460,46 @@ window.STORIES = [
     dateLong: "3 des 2026",
     tags: ["Justícia"],
     outletsTotal: 11,
-    headline: `Europa desencalla l'amnistia de Jové i Salvadó: només uns hi veuen un revés judicial`,
-    lead: `La justícia europea ha rebutjat les preguntes del Tribunal Superior de Justícia de Catalunya sobre l'amnistia de Jové i Salvadó, que ara l'ha de resoldre. Tots hi veuen llum verda; sobretot els mitjans progressistes i catalans expliquen que tomba la resistència del tribunal català i l'argument del risc d'impunitat.`,
+    headline: `Europa desencalla l'amnistia de Jové i Salvadó; el revés als jutges, d'un sol costat`,
+    lead: `La justícia europea ha rebutjat les preguntes del Tribunal Superior de Justícia de Catalunya sobre l'amnistia de Jové i Salvadó, els dos dirigents d'ERC encausats per l'organització de l'1-O. Tots els mitjans hi veuen el camí obert per aplicar-la; només els progressistes expliquen que el tribunal català es queda sense els arguments amb què la frenava.`,
     groups: [
       {
         key: "cat",
         name: "Premsa catalana",
         n: 5,
         outlets: "Ara, El Nacional, La Vanguardia, Nació Digital, VilaWeb",
-        bold: "Via lliure i un límit als jutges.",
-        text: `La decisió es presenta com a llum verda a l'amnistia i com la fi de la resistència del tribunal català; un titular diu que Europa «força el TSJC» a aplicar-la (Ara, El Nacional, Nació Digital, VilaWeb).`
+        bold: `Els mitjans catalans hi veuen un límit als jutges que frenaven l'amnistia.`,
+        text: `Presenten la decisió com el final de la resistència del tribunal català a aplicar-la, i VilaWeb titula que Europa «força el TSJC» a fer-ho (Ara, El Nacional, Nació Digital, VilaWeb).`
       },
       {
         key: "pe",
         name: "Progressistes estatals",
         n: 3,
         outlets: "Cadena SER, El País, elDiario.es",
-        bold: `Un «Revés» per als jutges que s'hi resistien.`,
-        text: `elDiario.es ho llegeix així i explica que també cau l'argument del risc d'impunitat, com la Cadena SER. El País destaca que s'aplana l'aplicació de l'amnistia.`
+        bold: "Un revés per als jutges que es resistien.",
+        text: `Expliquen que Europa també rebutja l'argument del risc d'impunitat (elDiario.es, Cadena SER), i destaquen que la decisió aplana l'aplicació de l'amnistia (El País).`
       },
       {
         key: "ce",
         name: "Conservadors estatals",
         n: 3,
         outlets: "Crónica Global, El Mundo, The Objective",
-        bold: "La secessió no toca els diners europeus.",
-        text: `L'argument central és que una caiguda de la renda per una secessió no afecta els interessos financers de la Unió Europea (The Objective, Crónica Global).`
+        bold: `Els conservadors destaquen l'argument econòmic del tribunal europeu.`,
+        text: `Si una part del territori se separés, la Unió no perdria diners, perquè aquell territori deixaria de contribuir al pressupost europeu (The Objective, Crónica Global). El Mundo anomena Jové i Salvadó «cerebros del procés».`
       }
     ],
     puntCec: {
-      bold: "El revés al tribunal català queda en un sol costat.",
-      text: `Dels 11 mitjans que seguim, expliquen la resistència del Tribunal Superior de Justícia de Catalunya 5 dels 7 progressistes i cap dels 4 conservadors. El mateix passa amb l'argument del risc d'impunitat, que Europa també descarta: el recullen 4 progressistes i cap conservador.`
+      bold: `Els mitjans conservadors no expliquen que la decisió deixa sense arguments el tribunal català.`,
+      text: `Cap dels quatre conservadors que seguim parla de la resistència d'aquest tribunal a aplicar l'amnistia, que sí que explica la majoria dels progressistes (5 de 7). Tampoc no recullen que Europa descarta el risc d'impunitat que el tribunal al·legava, un argument que surt a la majoria dels progressistes (4 de 7).`
     },
     noQuadra: [
-      `<b>Quan va insistir el tribunal català.</b> La setmana passada, segons El Nacional; al setembre, segons Nació Digital, va mantenir les seves preguntes a Europa.`,
-      `<b>El càrrec de Salvadó.</b> The Objective titula amb «dos diputados ERC»; Nació Digital i Crónica Global situen Salvadó com a director general del partit.`
+      `<b>Els mitjans no coincideixen en quan el tribunal català va mantenir les preguntes.</b> La setmana passada, segons El Nacional; al setembre, segons Nació Digital.`,
+      `<b>Els mitjans no coincideixen en el càrrec de Salvadó.</b> The Objective titula amb «dos diputados ERC»; Nació Digital i Crónica Global el situen com a director general del partit.`
     ],
     coincideixen: [
-      `<b>Llum verda a l'amnistia.</b> La justícia europea no admet les preguntes del tribunal català, i això obre el camí per aplicar l'amnistia (Ara, Cadena SER, La Vanguardia, The Objective).`,
-      `<b>L'argument de la secessió.</b> Europa considera que perdre renda per una secessió no afecta els interessos financers de la Unió (Ara, VilaWeb, The Objective, Crónica Global).`
+      `<b>Europa obre el camí per aplicar l'amnistia.</b> La justícia europea no admet les preguntes del tribunal català (Ara, Cadena SER, La Vanguardia, The Objective).`,
+      `<b>Europa descarta que una secessió li fes perdre diners.</b> Si una part del territori se separés, deixaria de contribuir al pressupost europeu, i per això la Unió no hi perdria (Ara, VilaWeb, The Objective, Crónica Global).`,
+      `<b>La decisió torna al tribunal català.</b> El Tribunal Superior de Justícia de Catalunya ha de resoldre sobre l'aplicació de l'amnistia a Jové i Salvadó (Ara, Nació Digital, Cadena SER).`
     ],
     preguntes: [
       `Si la justícia europea no veu cap problema per a la Unió, quin marge li queda al tribunal català i quan hauria de decidir?`,
@@ -609,39 +600,40 @@ window.STORIES = [
     es: {
       date: "3 dic",
       dateLong: "3 dic 2026",
-      headline: `Europa desbloquea la amnistía de Jové y Salvadó: solo unos ven un revés judicial`,
-      lead: `La justicia europea ha rechazado las preguntas del Tribunal Superior de Justicia de Cataluña sobre la amnistía de Jové y Salvadó, que ahora debe resolverla. Todos ven luz verde; sobre todo los medios progresistas y catalanes explican que tumba la resistencia del tribunal catalán y el argumento del riesgo de impunidad.`,
+      headline: `Europa desbloquea la amnistía de Jové y Salvadó; el revés a los jueces, de un solo lado`,
+      lead: `La justicia europea ha rechazado las preguntas del Tribunal Superior de Justicia de Cataluña sobre la amnistía de Jové y Salvadó, los dos dirigentes de ERC encausados por la organización del 1-O. Todos los medios ven abierto el camino para aplicarla; solo los progresistas explican que el tribunal catalán se queda sin los argumentos con los que la frenaba.`,
       groups: [
         {
           key: "cat",
           name: "Prensa catalana",
-          bold: "Vía libre y un límite a los jueces.",
-          text: `La decisión se presenta como luz verde a la amnistía y como el fin de la resistencia del tribunal catalán; un titular dice que Europa «força el TSJC» a aplicarla (Ara, El Nacional, Nació Digital, VilaWeb).`
+          bold: `Los medios catalanes ven un límite a los jueces que frenaban la amnistía.`,
+          text: `Presentan la decisión como el final de la resistencia del tribunal catalán a aplicarla, y VilaWeb titula que Europa «força el TSJC» a hacerlo (Ara, El Nacional, Nació Digital, VilaWeb).`
         },
         {
           key: "pe",
           name: "Progresistas estatales",
-          bold: "Un «Revés» para los jueces que se resistían.",
-          text: `elDiario.es lo lee así y explica que también cae el argumento del riesgo de impunidad, como la Cadena SER. El País destaca que se allana la aplicación de la amnistía.`
+          bold: "Un revés para los jueces que se resistían.",
+          text: `Explican que Europa también rechaza el argumento del riesgo de impunidad (elDiario.es, Cadena SER), y destacan que la decisión allana la aplicación de la amnistía (El País).`
         },
         {
           key: "ce",
           name: "Conservadores estatales",
-          bold: "La secesión no toca el dinero europeo.",
-          text: `El argumento central es que una caída de la renta por una secesión no afecta a los intereses financieros de la Unión Europea (The Objective, Crónica Global).`
+          bold: `Los conservadores destacan el argumento económico del tribunal europeo.`,
+          text: `Si una parte del territorio se separara, la Unión no perdería dinero, porque ese territorio dejaría de contribuir al presupuesto europeo (The Objective, Crónica Global). El Mundo llama a Jové y Salvadó «cerebros del procés».`
         }
       ],
       puntCec: {
-        bold: "El revés al tribunal catalán se queda en un solo lado.",
-        text: `De los 11 medios que seguimos, explican la resistencia del Tribunal Superior de Justicia de Cataluña 5 de los 7 progresistas y ninguno de los 4 conservadores. Ocurre lo mismo con el argumento del riesgo de impunidad, que Europa también descarta: lo recogen 4 progresistas y ningún conservador.`
+        bold: `Los medios conservadores no explican que la decisión deja sin argumentos al tribunal catalán.`,
+        text: `Ninguno de los cuatro conservadores que seguimos habla de la resistencia de ese tribunal a aplicar la amnistía, que sí explica la mayoría de los progresistas (5 de 7). Tampoco recogen que Europa descarta el riesgo de impunidad que el tribunal alegaba, un argumento que aparece en la mayoría de los progresistas (4 de 7).`
       },
       noQuadra: [
-        `<b>Cuándo insistió el tribunal catalán.</b> La semana pasada, según El Nacional; en septiembre, según Nació Digital, mantuvo sus preguntas a Europa.`,
-        `<b>El cargo de Salvadó.</b> The Objective titula con «dos diputados ERC»; Nació Digital y Crónica Global sitúan a Salvadó como director general del partido.`
+        `<b>Los medios no coinciden en cuándo el tribunal catalán mantuvo las preguntas.</b> La semana pasada, según El Nacional; en septiembre, según Nació Digital.`,
+        `<b>Los medios no coinciden en el cargo de Salvadó.</b> The Objective titula con «dos diputados ERC»; Nació Digital y Crónica Global lo sitúan como director general del partido.`
       ],
       coincideixen: [
-        `<b>Luz verde a la amnistía.</b> La justicia europea no admite las preguntas del tribunal catalán, lo que abre el camino para aplicar la amnistía (Ara, Cadena SER, La Vanguardia, The Objective).`,
-        `<b>El argumento de la secesión.</b> Europa considera que perder renta por una secesión no afecta a los intereses financieros de la Unión (Ara, VilaWeb, The Objective, Crónica Global).`
+        `<b>Europa abre el camino para aplicar la amnistía.</b> La justicia europea no admite las preguntas del tribunal catalán (Ara, Cadena SER, La Vanguardia, The Objective).`,
+        `<b>Europa descarta que una secesión le hiciera perder dinero.</b> Si una parte del territorio se separara, dejaría de contribuir al presupuesto europeo, y por eso la Unión no perdería (Ara, VilaWeb, The Objective, Crónica Global).`,
+        `<b>La decisión vuelve al tribunal catalán.</b> El Tribunal Superior de Justicia de Cataluña debe resolver sobre la aplicación de la amnistía a Jové y Salvadó (Ara, Nació Digital, Cadena SER).`
       ],
       preguntes: [
         `Si la justicia europea no ve ningún problema para la Unión, ¿qué margen le queda al tribunal catalán y cuándo debería decidir?`,
@@ -657,8 +649,8 @@ window.STORIES = [
     dateLong: "3 des 2026",
     tags: ["Política", "Justícia"],
     outletsTotal: 18,
-    headline: `Cas Leire Díez: la Fiscalia frena Sánchez; uns hi llegeixen un no, altres un encara no`,
-    lead: `Les fiscals anticorrupció demanen que Cerdán, Leire Díez i Pérez Dolset declarin abans de decidir si el cas de Sánchez ha d'anar al Suprem. El mateix escrit es titula de dues maneres: els mitjans progressistes tendeixen a destacar que no es demana imputar-lo; els conservadors, que primer cal interrogar els altres.`,
+    headline: `Cas Leire Díez: el mateix escrit fiscal, llegit com un «no» a imputar Sánchez o un «encara no»`,
+    lead: `Un informe de la Guàrdia Civil atribueix a Sánchez un paper rellevant en la trama, amb reunions i missatges, cosa que ell nega. Abans de decidir si el cas va al Suprem, Anticorrupció demana al jutge que interrogui tres investigats: Leire Díez, Santos Cerdán i Pérez Dolset. La majoria dels progressistes hi llegeix un no a imputar-lo; els conservadors, un ajornament.`,
     groups: [
       {
         key: "cat",
@@ -666,50 +658,51 @@ window.STORIES = [
         n: 5,
         outlets: "3Cat, Ara, El Nacional, La Vanguardia, Nació Digital",
         bold: "La Fiscalia no fa el pas, de moment.",
-        text: `Ara titula que «evita demanar la imputació»; es recullen el desmentiment de Sánchez i els dubtes sobre la solidesa de l'informe de la Guàrdia Civil (Ara, 3Cat, Nació Digital, El Nacional).`
+        text: `Ara titula que «evita demanar la imputació»; els mitjans catalans recullen que Sánchez nega les reunions i diu que les acusacions són falses, i dubtes sobre les proves, en part de la presidenta del PSOE (Ara, 3Cat, Nació Digital, El Nacional).`
       },
       {
         key: "sa",
         name: "Sense adscripció clara",
         n: 4,
         outlets: "20minutos, À Punt, aldia.cat, Vozpópuli",
-        bold: "Els indicis i el calendari.",
-        text: `À Punt detalla reunions que l'informe atribueix a Sánchez; Vozpópuli preveu que la decisió s'allargarà fins al 2027; aldia.cat i 20minutos expliquen la petició de declaracions.`
+        bold: `Els mitjans sense adscripció clara expliquen què diu l'informe i quins passos queden.`,
+        text: `À Punt detalla les reunions que l'informe atribueix a Sánchez; aldia.cat i 20minutos, que la Fiscalia vol escoltar primer els investigats, i Vozpópuli preveu que la decisió no arribarà fins al 2027.`
       },
       {
         key: "pe",
         name: "Progressistes estatals",
         n: 3,
         outlets: "El País, elDiario.es, RTVE",
-        bold: "Un rebuig provisional.",
-        text: `elDiario.es titula que la Fiscalia «rechaza por ahora imputar» Sánchez i qüestiona que hi hagi prova de les reunions; RTVE recull el desmentiment i El País, l'exigència d'una base sòlida per anar al Suprem.`
+        bold: "La Fiscalia rebutja, per ara, imputar Sánchez.",
+        text: `Segons elDiario.es, no hi ha cap prova que anés a les reunions que li atribueix l'informe. També s'hi recull el desmentiment de Sánchez (RTVE) i que portar el cas al Suprem exigeix una base sòlida d'indicis (El País).`
       },
       {
         key: "ce",
         name: "Conservadors estatals",
         n: 6,
         outlets: `ABC, El Debate, El Español, El Mundo, Europa Press, Libertad Digital`,
-        bold: "Primer declaracions, i els indicis sobre la taula.",
-        text: `Libertad Digital diu que Anticorrupció «aplaza la imputación» i detalla missatges que recull la Guàrdia Civil; El Español, pagaments que aquesta atribueix al PSOE; El Debate destaca la petició d'interrogatoris.`
+        bold: `Els conservadors hi veuen un ajornament i posen els indicis al davant.`,
+        text: `Anticorrupció «aplaza la imputación» (Libertad Digital), i es detallen missatges i pagaments que l'informe atribueix a Sánchez i al PSOE (Libertad Digital, El Español). El Debate parla de guerra bruta socialista.`
       }
     ],
     puntCec: {
-      bold: `El desmentiment i els dubtes surten sobretot d'un costat.`,
-      text: `Dels 14 mitjans progressistes i conservadors que seguim, 4 dels 7 progressistes qüestionen la base de l'informe i cap dels 7 conservadors; el desmentiment de Sánchez el recullen 4 progressistes i 1 conservador.`
+      bold: `Els mitjans conservadors gairebé no recullen el desmentiment de Sánchez ni els dubtes sobre les proves.`,
+      text: `Cap dels set conservadors que seguim recull dubtes sobre la base de l'informe de la Guàrdia Civil, que sí que surten a la majoria dels progressistes (4 de 7). El desmentiment de Sánchez també surt sobretot als progressistes (4 de 7): només un conservador el recull.`
     },
     noQuadra: [
-      `<b>Reunions atribuïdes a Sánchez.</b> Tres, segons la lectura que fa À Punt de l'informe de la Guàrdia Civil; dues a les quals hauria pogut assistir, segons elDiario.es, que hi nega valor de prova.`,
-      `<b>Indicis a l'informe.</b> Més d'una vintena contra Sánchez, segons Libertad Digital; fins a 22 seqüències de fets, segons À Punt. Totes dues xifres remeten a la Guàrdia Civil.`,
-      `<b>Missatges de Sánchez.</b> Libertad Digital i À Punt diuen que l'informe de la Guàrdia Civil en cita; Sánchez, en un comunicat que recull À Punt, retreu que no n'hi ha cap de seu.`
+      `<b>Els mitjans no coincideixen en quantes reunions hi va haver ni en si Sánchez hi va anar.</b> Tres, segons la lectura que fa À Punt de l'informe de la Guàrdia Civil; dues a les quals hauria pogut assistir, segons elDiario.es, que diu que no hi ha cap prova que hi anés.`,
+      `<b>Sánchez nega que l'informe contingui missatges seus.</b> Libertad Digital i À Punt diuen que l'informe de la Guàrdia Civil en cita; Sánchez, en un comunicat que recull À Punt, retreu que no n'hi ha cap.`
     ],
     coincideixen: [
-      `<b>Declaracions abans de decidir.</b> La Fiscalia demana al jutge Pedraz que citi Cerdán, Díez i Dolset com a investigats (Ara, RTVE, El Español, Europa Press).`,
-      `<b>Sánchez és aforat.</b> Només el Suprem el pot investigar, i portar-hi el cas exigeix una base d'indicis suficient i motivada (El País, Nació Digital, El Debate, Europa Press).`
+      `<b>La Fiscalia vol interrogar tres investigats abans de decidir.</b> Demana al jutge Pedraz que citi a declarar Cerdán, Díez i Dolset (Ara, RTVE, El Español, Europa Press).`,
+      `<b>Sánchez és aforat.</b> Només el Suprem el pot investigar, i portar-hi el cas exigeix una base d'indicis suficient i motivada (El País, Nació Digital, El Debate, Europa Press).`,
+      `<b>Tot parteix d'un informe de la Guàrdia Civil.</b> L'informe atribueix a Sánchez un paper rellevant en la trama i demana investigar-lo (Ara, Europa Press, À Punt, 20minutos).`
     ],
     preguntes: [
       `Quins indicis hauria de confirmar o desmentir una declaració perquè el cas passés al Suprem, i qui ho ha de valorar?`,
-      `Un informe policial recull indicis, no sentencia. Com canvia la teva lectura si el titular parla d'un rebuig o d'un ajornament?`,
-      `Les fiscals apliquen el mateix criteri que quan el PP va demanar imputar el PSOE. Què diu això sobre com s'hauria de jutjar aquest cas?`
+      `Un informe policial recull indicis, no proves jutjades. Com se n'hauria d'informar abans que un jutge els valori?`,
+      `Com canvia la lectura del cas si el titular parla d'un rebuig a imputar Sánchez o d'un ajornament?`,
+      `Les fiscals apliquen el mateix criteri que quan el PP va demanar imputar el PSOE. Fins a quin punt els partits fan servir les peticions d'imputació com a arma política?`
     ],
     days: [
       {
@@ -874,51 +867,52 @@ window.STORIES = [
     es: {
       date: "3–4 dic",
       dateLong: "3 dic 2026",
-      headline: `Caso Leire Díez: la Fiscalía frena con Sánchez; unos leen un no, otros un todavía no`,
-      lead: `Las fiscales anticorrupción piden que Cerdán, Leire Díez y Pérez Dolset declaren antes de decidir si el caso de Sánchez debe ir al Supremo. El mismo escrito se titula de dos maneras: los medios progresistas tienden a destacar que no se pide imputarle; los conservadores, que primero hay que interrogar a los demás.`,
+      headline: `Caso Leire Díez: el mismo escrito fiscal, leído como un «no» a imputar a Sánchez o un «aún no»`,
+      lead: `Un informe de la Guardia Civil atribuye a Sánchez un papel relevante en la trama, con reuniones y mensajes, algo que él niega. Antes de decidir si el caso va al Supremo, Anticorrupción pide al juez que interrogue a tres investigados: Leire Díez, Santos Cerdán y Pérez Dolset. La mayoría de los progresistas lee un no a imputarle; los conservadores, un aplazamiento.`,
       groups: [
         {
           key: "cat",
           name: "Prensa catalana",
           bold: "La Fiscalía no da el paso, de momento.",
-          text: `Ara titula que «evita demanar la imputació»; se recogen el desmentido de Sánchez y las dudas sobre la solidez del informe de la Guardia Civil (Ara, 3Cat, Nació Digital, El Nacional).`
+          text: `Ara titula que «evita demanar la imputació»; los medios catalanes recogen que Sánchez niega las reuniones y dice que las acusaciones son falsas, y dudas sobre las pruebas, en parte de la presidenta del PSOE (Ara, 3Cat, Nació Digital, El Nacional).`
         },
         {
           key: "sa",
           name: "Sin adscripción clara",
-          bold: "Los indicios y el calendario.",
-          text: `À Punt detalla reuniones que el informe atribuye a Sánchez; Vozpópuli prevé que la decisión se alargará hasta 2027; aldia.cat y 20minutos explican la petición de declaraciones.`
+          bold: `Los medios sin afiliación definida explican qué dice el informe y qué pasos quedan.`,
+          text: `À Punt detalla las reuniones que el informe atribuye a Sánchez; aldia.cat y 20minutos, que la Fiscalía quiere escuchar primero a los investigados, y Vozpópuli prevé que la decisión no llegará hasta 2027.`
         },
         {
           key: "pe",
           name: "Progresistas estatales",
-          bold: "Un rechazo provisional.",
-          text: `elDiario.es titula que la Fiscalía «rechaza por ahora imputar» a Sánchez y cuestiona que haya prueba de las reuniones; RTVE recoge el desmentido y El País, la exigencia de una base sólida para ir al Supremo.`
+          bold: "La Fiscalía rechaza, por ahora, imputar a Sánchez.",
+          text: `Según elDiario.es, no hay ninguna prueba de que fuera a las reuniones que le atribuye el informe. También se recoge el desmentido de Sánchez (RTVE) y que llevar el caso al Supremo exige una base sólida de indicios (El País).`
         },
         {
           key: "ce",
           name: "Conservadores estatales",
-          bold: "Primero declaraciones, y los indicios sobre la mesa.",
-          text: `Libertad Digital dice que Anticorrupción «aplaza la imputación» y detalla mensajes que recoge la Guardia Civil; El Español, pagos que esta atribuye al PSOE; El Debate destaca la petición de interrogatorios.`
+          bold: `Los conservadores ven un aplazamiento y ponen los indicios por delante.`,
+          text: `Anticorrupción «aplaza la imputación» (Libertad Digital), y se detallan mensajes y pagos que el informe atribuye a Sánchez y al PSOE (Libertad Digital, El Español). El Debate habla de guerra sucia socialista.`
         }
       ],
       puntCec: {
-        bold: "El desmentido y las dudas aparecen sobre todo en un lado.",
-        text: `De los 14 medios progresistas y conservadores que seguimos, 4 de los 7 progresistas cuestionan la base del informe y ninguno de los 7 conservadores; el desmentido de Sánchez lo recogen 4 progresistas y 1 conservador.`
+        bold: `Los medios conservadores apenas recogen el desmentido de Sánchez ni las dudas sobre las pruebas.`,
+        text: `Ninguno de los siete conservadores que seguimos recoge dudas sobre la base del informe de la Guardia Civil, que sí aparecen en la mayoría de los progresistas (4 de 7). El desmentido de Sánchez también aparece sobre todo en los progresistas (4 de 7): solo un conservador lo recoge.`
       },
       noQuadra: [
-        `<b>Reuniones atribuidas a Sánchez.</b> Tres, según la lectura que hace À Punt del informe de la Guardia Civil; dos a las que habría podido asistir, según elDiario.es, que les niega valor de prueba.`,
-        `<b>Indicios en el informe.</b> Más de una veintena contra Sánchez, según Libertad Digital; hasta 22 secuencias de hechos, según À Punt. Ambas cifras remiten a la Guardia Civil.`,
-        `<b>Mensajes de Sánchez.</b> Libertad Digital y À Punt dicen que el informe de la Guardia Civil los cita; Sánchez, en un comunicado que recoge À Punt, reprocha que no hay ninguno suyo.`
+        `<b>Los medios no coinciden en cuántas reuniones hubo ni en si Sánchez fue.</b> Tres, según la lectura que hace À Punt del informe de la Guardia Civil; dos a las que habría podido asistir, según elDiario.es, que dice que no hay ninguna prueba de que fuera.`,
+        `<b>Sánchez niega que el informe contenga mensajes suyos.</b> Libertad Digital y À Punt dicen que el informe de la Guardia Civil los cita; Sánchez, en un comunicado que recoge À Punt, reprocha que no hay ninguno.`
       ],
       coincideixen: [
-        `<b>Declaraciones antes de decidir.</b> La Fiscalía pide al juez Pedraz que cite a Cerdán, Díez y Dolset como investigados (Ara, RTVE, El Español, Europa Press).`,
-        `<b>Sánchez es aforado.</b> Solo el Supremo puede investigarle, y llevar allí el caso exige una base de indicios suficiente y motivada (El País, Nació Digital, El Debate, Europa Press).`
+        `<b>La Fiscalía quiere interrogar a tres investigados antes de decidir.</b> Pide al juez Pedraz que cite a declarar a Cerdán, Díez y Dolset (Ara, RTVE, El Español, Europa Press).`,
+        `<b>Sánchez es aforado.</b> Solo el Supremo puede investigarle, y llevar allí el caso exige una base de indicios suficiente y motivada (El País, Nació Digital, El Debate, Europa Press).`,
+        `<b>Todo parte de un informe de la Guardia Civil.</b> El informe atribuye a Sánchez un papel relevante en la trama y pide investigarle (Ara, Europa Press, À Punt, 20minutos).`
       ],
       preguntes: [
         `¿Qué indicios tendría que confirmar o desmentir una declaración para que el caso pasara al Supremo, y quién debe valorarlo?`,
-        `Un informe policial recoge indicios, no sentencia. ¿Cómo cambia tu lectura si el titular habla de un rechazo o de un aplazamiento?`,
-        `Las fiscales aplican el mismo criterio que cuando el PP pidió imputar al PSOE. ¿Qué dice eso sobre cómo debería juzgarse este caso?`
+        `Un informe policial recoge indicios, no pruebas juzgadas. ¿Cómo se debería informar de ellos antes de que un juez los valore?`,
+        `¿Cómo cambia la lectura del caso si el titular habla de un rechazo a imputar a Sánchez o de un aplazamiento?`,
+        `Las fiscales aplican el mismo criterio que cuando el PP pidió imputar al PSOE. ¿Hasta qué punto los partidos usan las peticiones de imputación como arma política?`
       ],
       footerOutlets: `Medios seguidos (18): 3Cat, Ara, El Nacional, La Vanguardia, Nació Digital; 20minutos, À Punt, aldia.cat, Vozpópuli; El País, elDiario.es, RTVE; ABC, El Debate, El Español, El Mundo, Europa Press, Libertad Digital. Piezas del 3 al 4 de diciembre de 2026.`
     }
