@@ -20,7 +20,7 @@
      "es" column is a DRAFT translation that still needs a native review. */
   var CHROME = {
     ca: {
-      pageTitle: "quèdiuqui",
+      pageTitle: "Qui diu què",
       langLabel: "Idioma", langNote: "",
       notice: "Resum generat amb IA a partir de titulars i entradetes, pendent de revisió editorial. Les valoracions són opinió editorial i provisional.",
       heroTitle: "Un mateix fet, <br class=\"br-m\">moltes lectures.",
@@ -40,7 +40,7 @@
       barLabel: "Cobertura per costat: ", groupBarLabel: " de "
     },
     es: {
-      pageTitle: "quèdiuqui",
+      pageTitle: "Qui diu què",
       langLabel: "Idioma",
       langNote: "Esta noticia todavía no está disponible en castellano; se muestra en catalán.",
       notice: "Resumen generado con IA a partir de titulares y entradillas, pendiente de revisión editorial. Las valoraciones son opinión editorial y provisional.",
@@ -301,7 +301,7 @@
     if (!s0) { home(); return; }
     var s = view(s0);
     var fallback = lang === "es" && !s0.es;
-    document.title = s.headline + " · quèdiuqui";
+    document.title = s.headline + " · Qui diu què";
 
     app.innerHTML = '<div class="wrap">' + header() +
       '<div class="notice">' + t("notice") + (fallback ? " " + t("langNote") : "") + "</div>" +
