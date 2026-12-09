@@ -61,7 +61,7 @@ b, strong { font-weight: 600; }
 .lang { display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 76px; height: 44px; margin: -6px 0; padding: 0 0 0 12px; background: none; border: 0; color: var(--brand-60); cursor: pointer; }
 .lang:hover, .lang[aria-expanded="true"] { color: var(--brand-90); }
 .lang-code { flex: 1; text-align: left; font-size: 12px; font-weight: 600; letter-spacing: .04em; }
-.lang-menu { position: absolute; right: 0; top: 100%; z-index: 5; margin: 0; padding: 4px 0; list-style: none; min-width: 130px; background: var(--surface); border: 1px solid var(--brand-60-20); box-shadow: 0 4px 12px rgba(45, 41, 36, .12); }
+.lang-menu { position: absolute; right: 0; top: 100%; z-index: 5; margin: 0; padding: 4px 0; list-style: none; width: 76px; background: var(--surface); border: 1px solid var(--brand-60-20); box-shadow: 0 4px 12px rgba(45, 41, 36, .12); }
 .lang-menu[hidden] { display: none; }
 .lang-opt { display: block; width: 100%; min-height: 40px; padding: 0 14px; text-align: left; font-size: 12px; font-weight: 600; letter-spacing: .04em; color: var(--brand-90); background: none; border: 0; cursor: pointer; }
 .lang-opt:hover { background: var(--brand-60-6); }
