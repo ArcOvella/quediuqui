@@ -22,7 +22,7 @@
     ca: {
       pageTitle: "Qui diu què",
       langLabel: "Idioma", langNote: "",
-      notice: "Resum generat amb IA a partir de titulars i entradetes, pendent de revisió editorial. Les valoracions són opinió editorial i provisional.",
+      notice: "Anàlisi generat amb IA a partir de retalls de mitjans, amb intenció imparcial i revisat per un humà.",
       heroTitle: "Un mateix fet, <br class=\"br-m\">moltes lectures.",
       heroLead: "Comparem com els mitjans d'Espanya i Catalunya expliquen les mateixes notícies, amb les xifres i les fonts a la vista.",
       topics: "Temes", all: "Tots", headlines: "Titulars", headlineOne: "titular", headlineMany: "titulars",
@@ -43,7 +43,7 @@
       pageTitle: "Qui diu què",
       langLabel: "Idioma",
       langNote: "Esta noticia todavía no está disponible en castellano; se muestra en catalán.",
-      notice: "Resumen generado con IA a partir de titulares y entradillas, pendiente de revisión editorial. Las valoraciones son opinión editorial y provisional.",
+      notice: "Análisis generado con IA a partir de recortes de medios, con intención imparcial y revisado por un humano.",
       heroTitle: "Un mismo hecho, <br class=\"br-m\">muchas lecturas.",
       heroLead: "Comparamos cómo los medios de España y Cataluña cuentan las mismas noticias, con las cifras y las fuentes a la vista.",
       topics: "Temas", all: "Todos", headlines: "Titulares", headlineOne: "titular", headlineMany: "titulares",
