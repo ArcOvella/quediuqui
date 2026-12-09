@@ -83,10 +83,10 @@ h2.t, .blind h2, .ask h2 { margin: 0; font: 700 18px/1 var(--display); letter-sp
 .br-m { display: none; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chip { display: inline-flex; align-items: center; gap: 4px; height: 32px; padding: 0 12px; border-radius: 0; font-size: 14px; font-weight: 500; line-height: 1; white-space: nowrap; cursor: pointer; background: var(--surface); color: var(--brand-90); border: 1px solid var(--brand-60-20); }
-.chip span { color: var(--brand-60); } /* brand-60 #5D5642 by design, contrast accepted */
+.chip span { color: #837E70; } /* sampled from the target snapshot (brand-60 at ~76% on white) */
 .chip:hover { border-color: var(--brand-dark); }
 .chip[aria-pressed="true"] { background: var(--brand-dark); color: var(--surface); border-color: var(--brand-dark); }
-.chip[aria-pressed="true"] span { color: var(--amber-bg); }
+.chip[aria-pressed="true"] span { color: #C4B9A7; }
 
 .cards { display: flex; flex-direction: column; gap: 20px; }
 .card { display: block; background: var(--brand-60-6); border-top: 1px solid var(--brand-40); padding: 18px 16px 20px; text-decoration: none; color: inherit; }
