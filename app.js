@@ -23,7 +23,7 @@
       pageTitle: "quèdiuqui",
       langLabel: "Idioma", langNote: "",
       notice: "Resum generat amb IA a partir de titulars i entradetes, pendent de revisió editorial. Les valoracions són opinió editorial i provisional.",
-      heroTitle: "Un mateix fet,\nmoltes lectures.",
+      heroTitle: "Un mateix fet, <br class=\"br-m\">moltes lectures.",
       heroLead: "Comparem com els mitjans d'Espanya i Catalunya expliquen les mateixes notícies, amb les xifres i les fonts a la vista.",
       topics: "Temes", all: "Tots", headlines: "Titulars", headlineOne: "titular", headlineMany: "titulars",
       outletsCompared: "mitjans comparats", outlets: "mitjans", back: "← Tots els titulars",
@@ -44,7 +44,7 @@
       langLabel: "Idioma",
       langNote: "Esta noticia todavía no está disponible en castellano; se muestra en catalán.",
       notice: "Resumen generado con IA a partir de titulares y entradillas, pendiente de revisión editorial. Las valoraciones son opinión editorial y provisional.",
-      heroTitle: "Un mismo hecho,\nmuchas lecturas.",
+      heroTitle: "Un mismo hecho, <br class=\"br-m\">muchas lecturas.",
       heroLead: "Comparamos cómo los medios de España y Cataluña cuentan las mismas noticias, con las cifras y las fuentes a la vista.",
       topics: "Temas", all: "Todos", headlines: "Titulares", headlineOne: "titular", headlineMany: "titulares",
       outletsCompared: "medios comparados", outlets: "medios", back: "← Todos los titulares",
@@ -105,7 +105,7 @@
     var globe = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"></circle><path d="M2.5 12h19"></path><path d="M12 2.5c2.6 2.7 4 6 4 9.5s-1.4 6.8-4 9.5c-2.6-2.7-4-6-4-9.5s1.4-6.8 4-9.5z"></path></svg>';
     var caret = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>';
     function opt(code, name) {
-      return '<li role="none"><button type="button" role="menuitemradio" class="lang-opt" data-lang="' + code + '" lang="' + code + '" aria-checked="' + (lang === code) + '">' + name + "</button></li>";
+      return '<li role="none"><button type="button" role="menuitemradio" class="lang-opt" data-lang="' + code + '" lang="' + code + '" aria-label="' + name + '" aria-checked="' + (lang === code) + '">' + code.toUpperCase() + "</button></li>";
     }
     return '<header class="hdr"><a class="logo" href="#/">Qui·diu·què</a>' +
       '<div class="lang-wrap"><button type="button" class="lang" aria-haspopup="menu" aria-expanded="false" aria-label="' + esc(t("langLabel") + ": " + (lang === "es" ? "Español" : "Català")) + '">' +
