@@ -21,7 +21,7 @@
   var CHROME = {
     ca: {
       pageTitle: "quèdiuqui",
-      langBtn: "Mostra la pàgina en castellà", langCode: "CA", langNote: "",
+      langLabel: "Idioma", langNote: "",
       notice: "Resum generat amb IA a partir de titulars i entradetes, pendent de revisió editorial. Les valoracions són opinió editorial i provisional.",
       heroTitle: "Un mateix fet,\nmoltes lectures.",
       heroLead: "Comparem com els mitjans d'Espanya i Catalunya expliquen les mateixes notícies, amb les xifres i les fonts a la vista.",
@@ -41,7 +41,7 @@
     },
     es: {
       pageTitle: "quèdiuqui",
-      langBtn: "Mostrar la página en catalán", langCode: "ES",
+      langLabel: "Idioma",
       langNote: "Esta noticia todavía no está disponible en castellano; se muestra en catalán.",
       notice: "Resumen generado con IA a partir de titulares y entradillas, pendiente de revisión editorial. Las valoraciones son opinión editorial y provisional.",
       heroTitle: "Un mismo hecho,\nmuchas lecturas.",
@@ -103,9 +103,14 @@
 
   function header() {
     var globe = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"></circle><path d="M2.5 12h19"></path><path d="M12 2.5c2.6 2.7 4 6 4 9.5s-1.4 6.8-4 9.5c-2.6-2.7-4-6-4-9.5s1.4-6.8 4-9.5z"></path></svg>';
-    return '<header class="hdr"><a class="logo" href="#/">QUÈDIUQUI</a>' +
-      '<button type="button" class="lang" aria-label="' + esc(t("langBtn")) + '" title="' + esc(t("langBtn")) + '" aria-pressed="' + (lang === "es") + '">' +
-      globe + '<span class="lang-code" aria-hidden="true">' + t("langCode") + "</span></button></header>";
+    var caret = '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>';
+    function opt(code, name) {
+      return '<li role="none"><button type="button" role="menuitemradio" class="lang-opt" data-lang="' + code + '" lang="' + code + '" aria-checked="' + (lang === code) + '">' + name + "</button></li>";
+    }
+    return '<header class="hdr"><a class="logo" href="#/">Qui·diu·què</a>' +
+      '<div class="lang-wrap"><button type="button" class="lang" aria-haspopup="menu" aria-expanded="false" aria-label="' + esc(t("langLabel") + ": " + (lang === "es" ? "Español" : "Català")) + '">' +
+      globe + '<span class="lang-code" aria-hidden="true">' + lang.toUpperCase() + "</span>" + caret + "</button>" +
+      '<ul class="lang-menu" role="menu" hidden>' + opt("ca", "Català") + opt("es", "Español") + "</ul></div></header>";
   }
 
   function bar(groups, cls) {
@@ -283,7 +288,7 @@
           '<div class="ol"><strong>' + esc(it[1]) + '</strong><a href="' + esc(it[4]) + '" target="_blank" rel="noopener">' + t("article") + " " + arrow + "</a></div>" +
           '<span class="fr" lang="' + it[3] + '">' + esc(it[2]) + "</span></div></div>";
       }).join("");
-      return '<details class="day" open><summary><span class="node"><i></i></span><span class="dt">' + d.date + '</span><span class="cn">' +
+      return '<details class="day"><summary><span class="node"><i></i></span><span class="dt">' + d.date + '</span><span class="cn">' +
         d.items.length + " " + (d.items.length === 1 ? t("articleOne") : t("articleMany")) + '</span><span class="dots" aria-hidden="true">' + dots + "</span>" + chev +
         '</summary><div class="items">' + items + "</div></details>";
     }).join("");
@@ -316,16 +321,38 @@
     if (h) story(h); else home();
   }
 
-  /* Language toggle: one delegated listener, re-renders the current page and keeps scroll and focus. */
+  /* Language dropdown: delegated listeners; re-render keeps scroll and returns focus to the button. */
+  function closeLang() {
+    var m = app.querySelector(".lang-menu"), b = app.querySelector(".lang");
+    if (m) m.hidden = true;
+    if (b) b.setAttribute("aria-expanded", "false");
+  }
   app.addEventListener("click", function (e) {
+    var opt = e.target.closest ? e.target.closest(".lang-opt") : null;
+    if (opt) {
+      var y = window.pageYOffset;
+      setLang(opt.getAttribute("data-lang"));
+      route();
+      window.scrollTo(0, y);
+      app.querySelector(".lang").focus();
+      return;
+    }
     var b = e.target.closest ? e.target.closest(".lang") : null;
-    if (!b) return;
-    var y = window.pageYOffset;
-    setLang(lang === "es" ? "ca" : "es");
-    route();
-    window.scrollTo(0, y);
-    var nb = app.querySelector(".lang");
-    if (nb) nb.focus();
+    if (b) {
+      var m = app.querySelector(".lang-menu"), open = m.hidden;
+      m.hidden = !open;
+      b.setAttribute("aria-expanded", String(open));
+      if (open) m.querySelector('[aria-checked="true"]').focus();
+    }
+  });
+  document.addEventListener("click", function (e) {
+    if (!(e.target.closest && e.target.closest(".lang-wrap"))) closeLang();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && app.querySelector(".lang-menu") && !app.querySelector(".lang-menu").hidden) {
+      closeLang();
+      app.querySelector(".lang").focus();
+    }
   });
 
   window.addEventListener("hashchange", route);
