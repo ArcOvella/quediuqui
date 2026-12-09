@@ -42,7 +42,7 @@
 
 /* ---------- Base ---------- */
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
 body { margin: 0; background: var(--surface); color: var(--brand-90); font: 15px/1.5 Inter, system-ui, sans-serif; }
 a { color: var(--brand-40); }
 a:hover { color: var(--brand-90); }
