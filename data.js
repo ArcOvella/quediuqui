@@ -1,4 +1,4 @@
-// Stories for the site. Exported from the Newsroom Sheet by quediuqui-publish (Sheet rev 238), last run 2026-12-06: S14, S15, S16, S17.
+// Stories for the site. Exported from the Newsroom Sheet by quediuqui-publish (Sheet rev 298), last run 2026-12-10: S19, S20, S24.
 // Catalan fields at top level; Spanish in each story's `es` block (not shown by the site yet).
 // Group keys: cat = Premsa catalana, sa = Sense adscripció clara, pe = Progressistes estatals, ce = Conservadors estatals.
 window.STORIES = [
@@ -1409,6 +1409,1352 @@ window.STORIES = [
         `Si la frontera de Ceuta es europea, ¿qué obligaciones tiene la Unión, tanto sobre el control como sobre las personas que llegan?`
       ],
       footerOutlets: `Medios seguidos (12): La Vanguardia; 20minutos, EFE, Vozpópuli; El País, elDiario.es, RTVE; ABC, El Debate, El Español, El Mundo, Libertad Digital. Piezas del 3 de diciembre de 2026.`
+    }
+  },
+
+  {
+    id: "S19",
+    date: "3–4 des",
+    dateLong: "3 des 2026",
+    tags: ["Política"],
+    outletsTotal: 20,
+    headline: `González torna a Veneçuela: «president electe» per a uns, excandidat per als altres`,
+    lead: `Edmundo González, candidat de l'oposició el 2024, va tornar a Caracas el 3 de desembre després de més de dos anys d'exili a Espanya i onze mesos després que els EUA capturessin Maduro; el va rebre l'opositora María Corina Machado. Els mitjans ho expliquen igual; canvia com l'anomenen: tres conservadors estatals, president electe, i la majoria dels altres, excandidat.`,
+    groups: [
+      {
+        key: "cat",
+        name: "Premsa catalana",
+        n: 4,
+        outlets: "3Cat, Ara, La Vanguardia, VilaWeb",
+        bold: `El reben a l'aeroport malgrat l'accés restringit.`,
+        text: `El partit de Machado denuncia que les autoritats van blocar l'accés (VilaWeb, 3Cat), i va ser un bany de masses (La Vanguardia). L'antichavisme el té per guanyador del 2024, i l'última paraula sobre les eleccions serà de Washington (Ara).`
+      },
+      {
+        key: "sa",
+        name: "Sense adscripció clara",
+        n: 4,
+        outlets: "20minutos, À Punt, EFE, Vozpópuli",
+        bold: "Un retorn que tanca un exili forçat.",
+        text: `Hi destaquen l'arribada i la resposta del ministre de l'Interior, Diosdado Cabello, que l'havia amenaçat (EFE); l'alegria i el bany de masses (20minutos); la seva trajectòria (Vozpópuli), i que va fugir després de denunciar frau (À Punt).`
+      },
+      {
+        key: "pe",
+        name: "Progressistes estatals",
+        n: 3,
+        outlets: "El País, elDiario.es, RTVE",
+        bold: "Machado i una multitud el reben a Caracas.",
+        text: `El retorn arriba en una transició sota la tutela dels EUA, que no han convidat González ni Machado a les converses (RTVE), gairebé un any després de l'atac nord-americà que va acabar amb la detenció de Maduro (elDiario.es).`
+      },
+      {
+        key: "ce",
+        name: "Conservadors estatals",
+        n: 9,
+        outlets: `ABC, El Confidencial, El Español, El Mundo, Europa Press, Libertad Digital, OKDiario, The Objective, VOZ`,
+        bold: "Machado i una multitud el reben.",
+        text: `Alguns l'anomenen president electe (Libertad Digital, OKDiario, VOZ) i el lliguen a la intervenció dels EUA (VOZ, Libertad Digital). El retorn pot impulsar les eleccions del 2027 (El Español) o no alterar l'equilibri de forces (El Confidencial).`
+      }
+    ],
+    puntCec: {
+      items: [
+        {
+          bold: "Cap costat no deixa fora res de pes.",
+          text: `Dels 16 mitjans progressistes i conservadors que seguim, cap aspecte surt només d'un costat; el més desigual, la resposta del Govern veneçolà, l'esmenten la meitat dels progressistes i dos conservadors (3 de 6 i 2 de 10).`
+        },
+        {
+          bold: `Ningú no aclareix si l'ordre de detenció continua vigent.`,
+          text: `Cap mitjà no diu si s'ha anul·lat, malgrat l'amnistia del febrer (Ara, 3Cat), ni recull cap declaració del Govern de Delcy Rodríguez sobre l'arribada.`
+        }
+      ]
+    },
+    noQuadra: [
+      `<b>El percentatge de González el 2024 depèn de qui compta.</b> El Consejo Nacional Electoral li va donar el 43,18% dels vots, sense publicar resultats per mesa; el Carter Center, amb les actes que va recollir l'oposició, més del 67% (VOZ). Canvia la font: el recompte oficial o les actes.`,
+      `<b>Els mitjans no coincideixen en si torna un president electe o un excandidat.</b> Libertad Digital, OKDiario i VOZ en diuen president electe; la majoria dels altres, excandidat, i atribueixen la victòria a qui la hi reconeix, com l'Eurocambra (Ara, El Español). Ell diu que custodia un mandat.`
+    ],
+    coincideixen: [
+      `<b>González va entrar al país sense ser retingut.</b> Va aterrar a Maiquetía, prop de Caracas, en un vol comercial des de Madrid i va passar el control migratori sense problemes; el 2024 havia marxat amb una ordre de detenció en contra (EFE, RTVE, ABC).`,
+      `<b>Machado el va rebre amb una multitud.</b> La líder opositora, que havia tornat el 25 d'octubre, l'esperava a l'aeroport, i més de 200 motos els van acompanyar fins a Caracas (Libertad Digital, El Confidencial, À Punt, 3Cat).`,
+      `<b>González promet tornar als carrers amb Machado quan calgui.</b> En un vídeo a X va dir que torna per ajudar a consolidar la democràcia i que la captura de Maduro pels EUA va obrir una nova etapa (OKDiario, RTVE, El Español, À Punt).`,
+      `<b>L'oposició vol eleccions el 2027.</b> Machado proposa el juliol, i la presidenta interina, Delcy Rodríguez, promet convocar-les però encara no n'ha fixat la data (El Español, 3Cat, OKDiario).`
+    ],
+    preguntes: [
+      `Si l'autoritat electoral no va publicar mai els resultats per mesa, amb quines proves es pot presentar algú com a guanyador d'unes eleccions?`,
+      `González diu que és custodi d'un mandat dels veneçolans. Quin pes pot tenir aquest mandat en una transició que depèn tant de Washington?`,
+      `Què hauria de canviar perquè un opositor pugui tornar sense dependre de la bona voluntat del govern que el perseguia?`
+    ],
+    days: [
+      {
+        date: "3 des",
+        items: [
+          [
+            "pe",
+            "El País",
+            `Edmundo González vuelve a Venezuela de su exilio en España: “Regresamos con esperanzas”`,
+            "es",
+            `https://elpais.com/videos/2026-12-03/edmundo-gonzalez-vuelve-a-venezuela-de-su-exilio-en-espana-regresamos-con-esperanzas.html`
+          ],
+          [
+            "cat",
+            "Ara",
+            `L’opositor Edmundo González torna avui a Veneçuela després de dos anys d’exili a Espanya`,
+            "ca",
+            `https://www.ara.cat/internacional/america/l-opositor-edmundo-gonzalez-torna-avui-venecuela-despres-anys-d-exili-espanya_1_5931980.html`
+          ],
+          [
+            "cat",
+            "La Vanguardia",
+            `Edmundo González regresa a Venezuela tras dos años de exilio en Madrid`,
+            "es",
+            `https://www.lavanguardia.com/internacional/20261203/11700313/edmundo-gonzalez-regresa-venezuela-dos-anos-exilio-madrid.html`
+          ],
+          [
+            "ce",
+            "Libertad Digital",
+            `Edmundo González Urrutia pone fin a su exilio en España y viaja a Venezuela`,
+            "es",
+            `https://www.libertaddigital.com/internacional/latinoamerica/2026-12-03/edmundo-gonzalez-urrutia-pone-fin-a-su-exilio-en-espana-y-viaja-a-venezuela-7501698/`
+          ],
+          [
+            "ce",
+            "OKDiario",
+            `Edmundo González regresa a Venezuela tras más de dos años de exilio en España: «Vuelvo con alegría y esperanza»`,
+            "es",
+            `https://okdiario.com/internacional/edmundo-gonzalez-regresa-venezuela-mas-dos-anos-exilio-mucha-alegria-esperanza-21338023`
+          ],
+          [
+            "ce",
+            "The Objective",
+            `María Corina Machado y la oposición esperan la vuelta de Edmundo González a Venezuela`,
+            "es",
+            `https://theobjective.com/internacional/2026-12-03/maria-corina-machado-oposicion-esperan-vuelta-edmundo-gonzalez-venezuela/`
+          ],
+          [
+            "ce",
+            "VOZ",
+            `Edmundo González regresa a Venezuela dos años después tras sufrir la represión de Nicolás Maduro`,
+            "es",
+            `https://voz.us/es/mundo/261203/1001119/edmundo-gonzalez-regresa-a-venezuela-dos-anos-despues.html`
+          ],
+          [
+            "sa",
+            "20minutos",
+            `Edmundo González regresa a Venezuela con "mucha alegría" y "esperanza" tras más de dos años de exilio`,
+            "es",
+            `https://www.20minutos.es/internacional/edmundo-gonzalez-regresa-venezuela-con-mucha-alegria-esperanza-tras-mas-dos-anos-exilio_7069469_0.html`
+          ],
+          [
+            "sa",
+            "EFE",
+            `Diosdado Cabello sobre el regreso a Venezuela de Edmundo González Urrutia: «Que venga»`,
+            "es",
+            `https://efe.com/mundo/2026-12-03/diosdado-cabello-regreso-edmundo-gonzalez-venezuela/`
+          ],
+          [
+            "sa",
+            "EFE",
+            `¿Quién es Edmundo González Urrutia, el «presidente» aclamado por la oposición que regresa a Venezuela?`,
+            "es",
+            `https://efe.com/mundo/2026-12-03/quien-es-edmundo-gonzalez-urrutia-expresidente-presidencial-regresa-venezuela/`
+          ],
+          [
+            "sa",
+            "Vozpópuli",
+            `De presidente electo al exilio: Edmundo González Urrutia regresa a Venezuela dos años después`,
+            "es",
+            `https://www.vozpopuli.com/internacional/de-presidente-electo-al-exilio-edmundo-gonzalez-urrutia-regresa-a-venezuela-2-anos-despues.html`
+          ]
+        ]
+      },
+      {
+        date: "4 des",
+        items: [
+          [
+            "pe",
+            "El País",
+            `Edmundo González Urrutia vuelve a Venezuela desde su exilio en España`,
+            "es",
+            `https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html`
+          ],
+          [
+            "pe",
+            "elDiario.es",
+            `El opositor Edmundo González vuelve a Venezuela tras dos años en España`,
+            "es",
+            `https://www.eldiario.es/internacional/edmundo-gonzalez-vuelve-venezuela-anos-espana_1_13715932.html`
+          ],
+          [
+            "pe",
+            "RTVE",
+            `Edmundo González regresa a Venezuela tras más de dos años de exilio en España`,
+            "es",
+            `https://www.rtve.es/noticias/20261204/edmundo-gonzalez-regresa-caracas-mas-dos-anos-exilio-espana/17342502.shtml`
+          ],
+          [
+            "cat",
+            "3Cat",
+            `Edmundo González Urrutia, opositor de Maduro, torna a Veneçuela després de dos anys d'exili a Espanya`,
+            "ca",
+            `https://www.3cat.cat/3catinfo/edmundo-gonzalez-urrutia-opositor-de-maduro-torna-a-venecuela-despres-de-dos-anys-dexili-a-espanya/noticia/3443680/`
+          ],
+          [
+            "cat",
+            "La Vanguardia",
+            `Baño de masas en la llegada de Edmundo González Urrutia a Venezuela`,
+            "es",
+            `https://www.lavanguardia.com/internacional/20261204/11700623/bano-masas-llegada-edmundo-gonzalez-urrutia-venezuela.html`
+          ],
+          [
+            "cat",
+            "VilaWeb",
+            `Edmundo González torna a Veneçuela després de més de dos anys d’exili`,
+            "ca",
+            `https://www.vilaweb.cat/noticies/edmundo-gonzalez-torna-venecuela-exili/`
+          ],
+          [
+            "ce",
+            "ABC",
+            `Edmundo González deja el exilio en España y entra sin problemas en Venezuela`,
+            "es",
+            `https://www.abc.es/internacional/edmundo-gonzalez-deja-exilio-madrid-vuelve-familia-20261204001954-nt.html`
+          ],
+          [
+            "ce",
+            "El Confidencial",
+            `Edmundo González regresa a Venezuela tras más de dos años en el exilio en España`,
+            "es",
+            `https://www.elconfidencial.com/mundo/2026-12-04/edmundo-gonzalez-regresa-venezuela-1tps_4478524/`
+          ],
+          [
+            "ce",
+            "El Español",
+            `Edmundo González regresa a Venezuela tras dos años exiliado para impulsar junto a Machado la convocatoria de elecciones`,
+            "es",
+            `https://www.elespanol.com/mundo/america/20261204/edmundo-gonzalez-regresa-venezuela-anos-exiliado-impulsar-junto-machado-convocatoria-elecciones/1003744482939_0.html`
+          ],
+          [
+            "ce",
+            "El Mundo",
+            `Edmundo González regresa a Venezuela: "¡Bienvenido, presidente electo!"`,
+            "es",
+            `https://www.elmundo.es/internacional/2026/12/04/6b125ceee85ecefa338b45b2.html`
+          ],
+          [
+            "ce",
+            "Europa Press",
+            `Edmundo González regresa a Venezuela tras más de dos años en España`,
+            "es",
+            `https://www.europapress.es/internacional/noticia-edmundo-gonzalez-aterriza-venezuela-mas-dos-anos-espana-20261204034218.html`
+          ],
+          [
+            "ce",
+            "Libertad Digital",
+            `Edmundo González llega a Venezuela en medio de una multitud encabezada por María Corina Machado`,
+            "es",
+            `https://www.libertaddigital.com/internacional/latinoamerica/2026-12-04/gonzalez-urrutia-llega-a-venezuela-en-medio-de-una-multitud-encabezada-por-maria-corina-machado-7501832/`
+          ],
+          [
+            "ce",
+            "The Objective",
+            `El regreso de Edmundo González a Venezuela tras más de dos años de exilio, en imágenes`,
+            "es",
+            `https://theobjective.com/galerias/internacional/2026-12-04/edmundo-gonzalez-venezuela-exilio-imagenes/`
+          ],
+          [
+            "ce",
+            "VOZ",
+            `El ganador de las presidenciales de 2024 en Venezuela regresa a casa: Edmundo González Urrutia aterriza en Caracas y se abraza con María Corina Machado`,
+            "es",
+            `https://voz.us/es/mundo/261204/1001130/regresa-a-casa-edmundo-gonzalez-urrutia-maria-corina-machado-venezuela.html`
+          ],
+          [
+            "sa",
+            "20minutos",
+            `Baño de masas para recibir a Edmundo González en su regreso a Venezuela tras más de dos años de exilio: "Es una nueva etapa"`,
+            "es",
+            `https://www.20minutos.es/internacional/machado-gonzalez-urrutia-se-reencuentran-venezuela-tras-mas-dos-anos-exilio-excandidato-espana_7069552_0.html`
+          ],
+          [
+            "sa",
+            "À Punt",
+            `Edmundo González torna a Veneçuela després de més de dos anys exiliat a Espanya`,
+            "ca",
+            `https://www.apuntmedia.es/noticies/mon/edmundo-gonzalez-torna-venecuela-despres-anys-exiliat-espanya_1_1913535.html`
+          ],
+          [
+            "sa",
+            "EFE",
+            `Edmundo González Urrutia aterriza en Venezuela tras más de dos años en el exilio`,
+            "es",
+            `https://efe.com/mundo/2026-12-04/edmundo-gonzalez-regresa-venezuela-exilio/`
+          ]
+        ]
+      }
+    ],
+    footerOutlets: `Mitjans seguits (20): 3Cat, Ara, La Vanguardia, VilaWeb; 20minutos, À Punt, EFE, Vozpópuli; El País, elDiario.es, RTVE; ABC, El Confidencial, El Español, El Mundo, Europa Press, Libertad Digital, OKDiario, The Objective, VOZ. Peces del 3 al 4 de desembre de 2026.`,
+    es: {
+      date: "3–4 dic",
+      dateLong: "3 dic 2026",
+      headline: `González vuelve a Venezuela: «presidente electo» para unos, excandidato para los demás`,
+      lead: `Edmundo González, candidato de la oposición en 2024, volvió a Caracas el 3 de diciembre tras más de dos años de exilio en España y once meses después de que EE. UU. capturara a Maduro; lo recibió la opositora María Corina Machado. Los medios lo cuentan igual; cambia cómo lo llaman: tres conservadores, presidente electo, y la mayoría de los demás, excandidato.`,
+      groups: [
+        {
+          key: "cat",
+          name: "Prensa catalana",
+          bold: "Lo reciben en el aeropuerto pese al acceso restringido.",
+          text: `El partido de Machado denuncia que las autoridades bloquearon el acceso (VilaWeb, 3Cat), y fue un baño de masas (La Vanguardia). El antichavismo lo tiene por ganador de 2024, y la última palabra sobre las elecciones será de Washington (Ara).`
+        },
+        {
+          key: "sa",
+          name: "Sin adscripción clara",
+          bold: "Un regreso que cierra un exilio forzado.",
+          text: `Destacan la llegada y la respuesta del ministro de Interior, Diosdado Cabello, que lo había amenazado (EFE); la alegría y el baño de masas (20minutos); su trayectoria (Vozpópuli), y que huyó tras denunciar fraude (À Punt).`
+        },
+        {
+          key: "pe",
+          name: "Progresistas estatales",
+          bold: "Machado y una multitud lo reciben en Caracas.",
+          text: `El regreso llega en una transición bajo la tutela de EE. UU., que no ha invitado a González ni a Machado a las conversaciones (RTVE), casi un año después del ataque estadounidense que acabó con la detención de Maduro (elDiario.es).`
+        },
+        {
+          key: "ce",
+          name: "Conservadores estatales",
+          bold: "Machado y una multitud lo reciben.",
+          text: `Algunos lo llaman presidente electo (Libertad Digital, OKDiario, VOZ) y lo vinculan a la intervención de EE. UU. (VOZ, Libertad Digital). El regreso puede impulsar las elecciones de 2027 (El Español) o no alterar el equilibrio de fuerzas (El Confidencial).`
+        }
+      ],
+      puntCec: {
+        items: [
+          {
+            bold: "Ningún lado deja fuera nada de peso.",
+            text: `De los 16 medios progresistas y conservadores que seguimos, ningún aspecto sale solo de un lado; el más desigual, la respuesta del Gobierno venezolano, lo mencionan la mitad de los progresistas y dos conservadores (3 de 6 y 2 de 10).`
+          },
+          {
+            bold: "Nadie aclara si la orden de detención sigue vigente.",
+            text: `Ningún medio dice si se ha anulado, pese a la amnistía de febrero (Ara, 3Cat), ni recoge ninguna declaración del Gobierno de Delcy Rodríguez sobre la llegada.`
+          }
+        ]
+      },
+      noQuadra: [
+        `<b>El porcentaje de González en 2024 depende de quién cuenta.</b> El Consejo Nacional Electoral le dio el 43,18% de los votos, sin publicar resultados por mesa; el Carter Center, con las actas que recogió la oposición, más del 67% (VOZ). Cambia la fuente: el recuento oficial o las actas.`,
+        `<b>Los medios no coinciden en si vuelve un presidente electo o un excandidato.</b> Libertad Digital, OKDiario y VOZ lo llaman presidente electo; la mayoría de los demás, excandidato, y atribuyen la victoria a quien se la reconoce, como la Eurocámara (Ara, El Español). Él dice que custodia un mandato.`
+      ],
+      coincideixen: [
+        `<b>González entró en el país sin ser retenido.</b> Aterrizó en Maiquetía, cerca de Caracas, en un vuelo comercial desde Madrid y pasó el control migratorio sin problemas; en 2024 se había marchado con una orden de detención en su contra (EFE, RTVE, ABC).`,
+        `<b>Machado lo recibió con una multitud.</b> La líder opositora, que había vuelto el 25 de octubre, lo esperaba en el aeropuerto, y más de 200 motos los acompañaron hasta Caracas (Libertad Digital, El Confidencial, À Punt, 3Cat).`,
+        `<b>González promete volver a las calles con Machado cuando haga falta.</b> En un vídeo en X dijo que vuelve para ayudar a consolidar la democracia y que la captura de Maduro por EE. UU. abrió una nueva etapa (OKDiario, RTVE, El Español, À Punt).`,
+        `<b>La oposición quiere elecciones en 2027.</b> Machado propone julio, y la presidenta interina, Delcy Rodríguez, promete convocarlas pero aún no ha fijado la fecha (El Español, 3Cat, OKDiario).`
+      ],
+      preguntes: [
+        `Si la autoridad electoral nunca publicó los resultados por mesa, ¿con qué pruebas se puede presentar a alguien como ganador de unas elecciones?`,
+        `González dice que es custodio de un mandato de los venezolanos. ¿Qué peso puede tener ese mandato en una transición que depende tanto de Washington?`,
+        `¿Qué tendría que cambiar para que un opositor pueda volver sin depender de la buena voluntad del gobierno que lo perseguía?`
+      ],
+      footerOutlets: `Medios seguidos (20): 3Cat, Ara, La Vanguardia, VilaWeb; 20minutos, À Punt, EFE, Vozpópuli; El País, elDiario.es, RTVE; ABC, El Confidencial, El Español, El Mundo, Europa Press, Libertad Digital, OKDiario, The Objective, VOZ. Piezas del 3 al 4 de diciembre de 2026.`
+    }
+  },
+
+  {
+    id: "S20",
+    date: "3–6 des",
+    dateLong: "3 des 2026",
+    tags: ["Política"],
+    outletsTotal: 29,
+    headline: `Gestora d'Armengol: un «mur» per als catalans; sense autocrítica per a alguns conservadors`,
+    lead: `El Comitè Federal del PSOE va aprovar per unanimitat el 5 de desembre la gestora, la direcció provisional presidida per Francina Armengol que el dirigirà fins que triï el successor de Pedro Sánchez, en una data per fixar. La cobertura és semblant; canvia l'èmfasi: els catalans destaquen el mur promès davant PP i Vox, i alguns conservadors, la falta d'autocrítica.`,
+    groups: [
+      {
+        key: "cat",
+        name: "Premsa catalana",
+        n: 6,
+        outlets: `3Cat, Ara, El Nacional, La Vanguardia, Nació Digital, VilaWeb`,
+        bold: `El PSOE es presenta unit i promet fer de mur davant PP i Vox.`,
+        text: `Destaquen que Armengol posa per davant l'oposició al futur govern i aparca la successió (3Cat, El Nacional, Ara, Nació Digital, La Vanguardia), i que el president Illa defensa el llegat de Sánchez (El Nacional, Nació Digital).`
+      },
+      {
+        key: "sa",
+        name: "Sense adscripció clara",
+        n: 10,
+        outlets: `20minutos, À Punt, aldia.cat, Ara Balears, EFE, IB3, Las Provincias, Última Hora, Valencia Plaza, Vozpópuli`,
+        bold: `Els mitjans sense adscripció clara expliquen la gestora i el pes dels territoris.`,
+        text: `EFE i À Punt destaquen la unanimitat i el calendari aparcat; IB3 i Ara Balears, el salt d'Armengol; Las Provincias, que els líders territorials hi col·loquen gent seva, i Vozpópuli, que el PSOE no ajusta comptes.`
+      },
+      {
+        key: "pe",
+        name: "Progressistes estatals",
+        n: 4,
+        outlets: "Cadena SER, El País, elDiario.es, RTVE",
+        bold: `El PSOE tanca files entorn d'Armengol i reivindica Sánchez.`,
+        text: `Destaquen la unanimitat i que la data del congrés queda per a la gestora (RTVE, El País, Cadena SER), i la promesa d'una oposició de «pie en pared» (elDiario.es). Recullen veus autocrítiques com Pilar Alegría (RTVE, elDiario.es).`
+      },
+      {
+        key: "ce",
+        name: "Conservadors estatals",
+        n: 9,
+        outlets: `ABC, Crónica Global, El Debate, El Español, El Mundo, Europa Press, La Razón, Libertad Digital, The Objective`,
+        bold: `Els conservadors destaquen qui controla la gestora i el calendari aparcat.`,
+        text: `Detallen noms i equilibris territorials (Europa Press, El Debate, The Objective). Alguns hi veuen Armengol reivindicar Sánchez «sin autocrítica» (Libertad Digital), i El Español, una gestora nascuda sota sospita.`
+      }
+    ],
+    puntCec: {
+      items: [
+        {
+          bold: "Cap costat no deixa fora cap tema central.",
+          text: `Tant els progressistes com els conservadors que seguim expliquen la unitat, el calendari i el llegat de Sánchez en proporcions semblants (9 i 10 mitjans).`
+        },
+        {
+          bold: `Gairebé ningú no parla dels vincles de membres de la gestora amb el cas Koldo.`,
+          text: `Només El Español recorda contactes d'Armengol amb investigats d'aquest cas de presumpta corrupció i obres adjudicades pel departament de Rebeca Torró a l'empresa d'un altre investigat (1 de 19).`
+        }
+      ]
+    },
+    noQuadra: [
+      `<b>Els mitjans no coincideixen en si ja està decidit que el congrés serà després de maig.</b> El Español ho dona per fet i Libertad Digital titula que els barons imposen l'ajornament; la direcció del PSOE diu que no ha canviat res i que ho decidirà la gestora (Europa Press, El Debate, RTVE, Ara).`,
+      `<b>Els mitjans no coincideixen en si al Comitè hi va haver autocrítica.</b> Segons La Razón, ningú no en va fer, i El Español i ABC diuen que s'evita; RTVE i elDiario.es recullen que l'aragonesa Pilar Alegría demana analitzar la derrota, i RTVE i EFE, que l'asturià Adrián Barbón diu que el partit en fa.`,
+      `<b>Els mitjans no coincideixen en si la gestora és majoritàriament afí a Sánchez.</b> Europa Press hi veu una àmplia majoria de vocals afins i només dos crítics; Las Provincias, El Español, Ara i Libertad Digital hi veuen gent de confiança de cada baró, de sensibilitats diverses.`
+    ],
+    coincideixen: [
+      `<b>El Comitè Federal va aprovar la gestora per unanimitat.</b> És una direcció provisional de 22 membres, 12 dones i 10 homes segons el PSOE, amb un representant per federació (RTVE, Europa Press, À Punt, El Nacional).`,
+      `<b>Armengol és la primera dona que dirigeix el PSOE.</b> Presidenta del Congrés i líder dels socialistes balears, encapçalarà el partit fins al congrés extraordinari, amb Rebeca Torró de coordinadora (EFE, La Razón, Ara Balears, Vozpópuli).`,
+      `<b>La data del congrés que triarà el successor queda per a més endavant.</b> La gestora, amb la primera reunió prevista el 9 de desembre, l'ha de proposar i un altre Comitè Federal l'ha d'aprovar (RTVE, El Debate, La Razón, Ara).`,
+      `<b>Armengol reivindica el llegat de Sánchez i promet una oposició dura a PP i Vox.</b> En l'únic discurs obert, va agrair la feina de Sánchez i va dir que el PSOE es plantarà davant de qualsevol retallada de drets (elDiario.es, El Español, Vozpópuli, Nació Digital).`
+    ],
+    preguntes: [
+      `Una gestora pactada entre tots els territoris dona estabilitat. Quin marge li queda per prendre decisions que incomodin algun baró?`,
+      `Ajornar el congrés fins després de les municipals i autonòmiques de maig protegeix els candidats locals. Què perd un partit que fa campanya sense un líder escollit?`,
+      `Després d'una derrota, tancar files evita la divisió. Com es pot saber si també ajorna el debat sobre què va fallar?`
+    ],
+    days: [
+      {
+        date: "3 des",
+        items: [
+          [
+            "pe",
+            "RTVE",
+            `El PSOE se encomienda a una gestora de "unidad y moderación" liderada por Armengol con el respaldo de los líderes territoriales`,
+            "es",
+            `https://www.rtve.es/noticias/20261203/psoe-se-encomienda-a-gestora-unidad-moderacion-liderada-por-armengol-con-respaldo-lideres-territoriales/17342799.shtml`
+          ],
+          [
+            "ce",
+            "Europa Press",
+            `La gestora del PSOE celebrará su primera reunión el día 9 y tendrá un mandato amplio de entre tres y nueve meses`,
+            "es",
+            `https://www.europapress.es/nacional/noticia-gestora-psoe-celebrara-primera-reunion-dia-tendra-mandato-amplio-tres-nueve-meses-20261203143935.html`
+          ],
+          [
+            "sa",
+            "Las Provincias",
+            "El PSOE salva su primer escollo con una gestora coral",
+            "es",
+            `https://www.lasprovincias.es/politica/psoe-salva-primer-escollo-gestora-coral-20261203201703-ntrc.html`
+          ]
+        ]
+      },
+      {
+        date: "4 des",
+        items: [
+          [
+            "pe",
+            "Cadena SER",
+            "La ibicenca Milena Herrera, en la gestora del PSOE",
+            "es",
+            `https://cadenaser.com/baleares/2026/12/04/la-ibicenca-milena-herrera-en-la-gestora-del-psoe-radio-ibiza/`
+          ],
+          [
+            "pe",
+            "Cadena SER",
+            `La socialista lacianiega y vicesecretaria general del PSOE en CyL, Nuria Rubio, entra en la gestora Federal`,
+            "es",
+            `https://cadenaser.com/castillayleon/2026/12/04/la-socialista-lacianiega-y-vicesecretaria-general-del-psoe-en-cyl-nuria-rubio-entra-en-la-gestora-federal-radio-bierzo/`
+          ],
+          [
+            "pe",
+            "Cadena SER",
+            "La navarra Esther Iso será vocal de la gestora del PSOE",
+            "es",
+            `https://cadenaser.com/navarra/2026/12/04/la-navarra-esther-iso-sera-vocal-de-la-gestora-del-psoe-radio-pamplona/`
+          ],
+          [
+            "pe",
+            "Cadena SER",
+            `La gestora que dirigirá al PSOE hasta el congreso extraordinario: 22 personas lideradas por Francina Armengol`,
+            "es",
+            `https://cadenaser.com/nacional/2026/12/04/la-gestora-que-dirigira-al-psoe-hasta-el-congreso-extraordinario-22-personas-lideradas-por-francina-armengol-cadena-ser/`
+          ],
+          [
+            "pe",
+            "elDiario.es",
+            `El líder del PSOE de Málaga entrará en la gestora federal tras la falta de consenso para que esté dentro Montero`,
+            "es",
+            `https://www.eldiario.es/andalucia/lider-psoe-malaga-entrara-gestora-federal-falta-consenso-montero_1_13716082.html`
+          ],
+          [
+            "pe",
+            "elDiario.es",
+            `Torró eleva una propuesta de gestora del PSOE de 22 personas pactada con los territorios`,
+            "es",
+            `https://www.eldiario.es/politica/torro-eleva-propuesta-gestora-psoe-22-personas-pactada-territorios_1_13716375.html`
+          ],
+          [
+            "pe",
+            "RTVE",
+            `El PSOE diseña una gestora con una lista con 12 mujeres y 10 hombres bajo la presidencia de Armengol`,
+            "es",
+            `https://www.rtve.es/noticias/20261204/psoe-gestora-partido-dimision-sanchez/17344318.shtml`
+          ],
+          [
+            "cat",
+            "Ara",
+            `Aquestes són les 22 persones que decidiran el futur immediat del PSOE`,
+            "ca",
+            `https://www.ara.cat/politica/eleccions-generals/aquests-son-22-persones-decidiran-futur-immediat-psoe_1_5933049.html`
+          ],
+          [
+            "cat",
+            "VilaWeb",
+            `Armengol, Torró, Hereu, Mascarell i Herrera formaran part de la gestora del PSOE`,
+            "ca",
+            `https://www.vilaweb.cat/noticies/armengol-torro-hereu-mascarell-i-herrera-formaran-part-de-la-gestora-del-psoe/`
+          ],
+          [
+            "ce",
+            "El Debate",
+            `Estos son los 22 nombres de la gestora del PSOE: el ministro Hereu y Adriana Lastra, la ex mano derecha de Sánchez`,
+            "es",
+            `https://www.eldebate.com/espana/20261204/psoe-disena-gestora-lista-compuesta-doce-mujeres-diez-hombres_488549.html`
+          ],
+          [
+            "ce",
+            "El Español",
+            `La gestora del PSOE nace bajo sospecha por los vínculos de Armengol con Koldo y Aldama y de Torró con el constructor Ruz`,
+            "es",
+            `https://www.elespanol.com/espana/20261204/gestora-psoe-nace-sospecha-vinculos-armengol-koldo-aldama-torro-constructor-ruz/1003744482877_0.html`
+          ],
+          [
+            "ce",
+            "El Español",
+            `El PSOE crea una 'gestora de salvación': de Lastra al 'dos' de Page o Sabrina Moh, señalada por el escándalo de Melilla`,
+            "es",
+            `https://www.elespanol.com/espana/politica/20261204/psoe-crea-gestora-salvacion-lastra-page-sabrina-moh-senalada-escandalo-melilla/1003744483654_0.html`
+          ],
+          [
+            "ce",
+            "El Mundo",
+            `Adriana Lastra estará en la Gestora que pilotará la sucesión de Pedro Sánchez en el PSOE en representación de Asturias`,
+            "es",
+            `https://www.elmundo.es/espana/2026/12/04/6b128e8f21efa005248b45b4.html`
+          ],
+          [
+            "ce",
+            "Europa Press",
+            `Torró coordinará la gestora del PSOE presidida por Armengol, con representantes de todas las federaciones`,
+            "es",
+            `https://www.europapress.es/nacional/noticia-torro-coordinara-gestora-psoe-presidida-armengol-representantes-todas-federaciones-20261204112117.html`
+          ],
+          [
+            "ce",
+            "The Objective",
+            `El PSOE propone una gestora con 22 miembros y la presencia de Adriana Lastra`,
+            "es",
+            `https://theobjective.com/espana/politica/2026-12-04/el-psoe-propone-una-gestora-con-22-miembros-y-la-presencia-de-adriana-lastra/`
+          ],
+          [
+            "sa",
+            "Las Provincias",
+            "Los barones sientan a sus fieles en la gestora del PSOE",
+            "es",
+            `https://www.lasprovincias.es/politica/barones-sientan-fieles-gestora-psoe-20261204112158-ntrc.html`
+          ],
+          [
+            "sa",
+            "Última Hora",
+            "Milena Herrera será la voz del PSIB en la gestora del PSOE",
+            "es",
+            `https://www.ultimahora.es/noticias/local/2026/12/04/2763701/milena-herrera-sera-voz-del-psib-gestora-del-psoe.html`
+          ],
+          [
+            "sa",
+            "Valencia Plaza",
+            `Comunitat Valenciana | El secretario de Organización del PSPV, Vicent Mascarell, representante valenciano en la gestora del PSOE`,
+            "es",
+            `https://valenciaplaza.com/valenciaplaza/comunitat-valenciana1/el-secretario-de-organizacion-del-pspv-vicent-mascarell-representante-valenciano-en-la-gestora-del-psoe`
+          ]
+        ]
+      },
+      {
+        date: "5 des",
+        items: [
+          [
+            "pe",
+            "Cadena SER",
+            `Page pide recuperar la confianza de los votantes "desde la sensatez" en el primer Comité Federal tras la dimisión de Sánchez`,
+            "es",
+            `https://cadenaser.com/castillalamancha/2026/12/05/page-tras-el-primer-comite-federal-del-pos-sanchismo-para-gobernar-hay-que-hacerlo-desde-la-sensatez-ser-toledo/`
+          ],
+          [
+            "pe",
+            "Cadena SER",
+            `Pedro Sánchez reaparecerá por primera vez tras su dimisión como líder del PSOE este domingo en el Día de la Constitución`,
+            "es",
+            `https://cadenaser.com/nacional/2026/12/05/pedro-sanchez-reaparecera-por-primera-vez-tras-su-dimision-como-lider-del-psoe-este-domingo-en-el-dia-de-la-constitucion-cadena-ser/`
+          ],
+          [
+            "pe",
+            "El País",
+            `El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”`,
+            "es",
+            `https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html`
+          ],
+          [
+            "pe",
+            "El País",
+            "Un Comité Federal del PSOE de tregua",
+            "es",
+            `https://elpais.com/videos/2026-12-05/un-comite-federal-del-psoe-de-tregua.html`
+          ],
+          [
+            "pe",
+            "elDiario.es",
+            `El PSOE aprueba su gestora y Armengol promete "pie en pared" con PP y Vox: "La gente nos necesita"`,
+            "es",
+            `https://www.eldiario.es/politica/comite-federal-psoe-aprueba-unanimidad-nueva-gestora_1_13718938.html`
+          ],
+          [
+            "pe",
+            "elDiario.es",
+            `Francina Armengol, dentro del Comité Federal: "Mi intención es hablar, escuchar y luego decidir juntos el calendario"`,
+            "es",
+            `https://www.eldiario.es/politica/francina-armengol-reunion-comite-federal-intencion-hablar-escuchar-luego-decidir-calendario_1_13719133.html`
+          ],
+          [
+            "pe",
+            "RTVE",
+            `Francina Armengol: presidenta de Baleares, del Congreso de los Diputados y ahora líder de la gestora que pilotará el PSOE`,
+            "es",
+            `https://www.rtve.es/noticias/20261205/armengol-perfil-lider-gestora-psoe/17343723.shtml`
+          ],
+          [
+            "pe",
+            "RTVE",
+            `El PSOE exhibe unidad en el Comité Federal y aplaza el debate sobre la fecha del Congreso Extraordinario`,
+            "es",
+            `https://www.rtve.es/noticias/20261205/comite-federal-psoe-directo-video-resumen/17343503.shtml`
+          ],
+          [
+            "pe",
+            "RTVE",
+            `El PSOE constituye este sábado una gestora de consenso a la espera de marcar en el calendario la fecha de sus primarias`,
+            "es",
+            `https://www.rtve.es/noticias/20261205/psoe-constituye-gestora-consenso-espera-calendario-primarias/17341722.shtml`
+          ],
+          [
+            "pe",
+            "RTVE",
+            `Los barones socialistas cierran filas en torno a Armengol y reivindican el "legado" de Sánchez en un Comité "de unidad"`,
+            "es",
+            `https://www.rtve.es/noticias/20261205/barones-socialistas-cierran-filas-torno-a-armengol-reivindican-legado-sanchez-ante-comite-unidad/17346022.shtml`
+          ],
+          [
+            "pe",
+            "RTVE",
+            `El Comité Federal del PSOE aprueba por unanimidad la gestora con Armengol al frente: "Empezamos bien y terminaremos mejor"`,
+            "es",
+            `https://www.rtve.es/noticias/20261205/psoe-gestora-armengol-sanchez-elecciones-generales/17345969.shtml`
+          ],
+          [
+            "cat",
+            "3Cat",
+            `Armengol ja presideix la gestora del PSOE, reivindica Sánchez i avisa PP-Vox: "Ens tindran davant"`,
+            "ca",
+            `https://www.3cat.cat/3catinfo/el-psoe-reuneix-el-comite-federal-per-formalitzar-la-gestora-amb-22-noms-que-marcaran-el-futur-del-partit/noticia/3443769/`
+          ],
+          [
+            "cat",
+            "Ara",
+            `El PSOE exhibeix unitat al voltant d’Armengol i ajorna el debat sobre el calendari de la successió`,
+            "ca",
+            `https://www.ara.cat/politica/armengol-nova-lider-gestora-psoe-serem-mur-contencio-davant-pp-vox_1_5934306.html`
+          ],
+          [
+            "cat",
+            "El Nacional",
+            `Armengol empeny el PSOE a fer de "mur" davant PP i Vox i evita obrir ja el debat de successió`,
+            "ca",
+            `https://www.elnacional.cat/ca/politica/armengol-empeny-psoe-fer-mur-davant-pp-vox-evita-obrir-ja-debat-successio_1736283_102.html`
+          ],
+          [
+            "cat",
+            "El Nacional",
+            `Illa tanca files amb Sánchez i carrega contra els intents d'erosionar el seu llegat: "En prenem nota"`,
+            "ca",
+            `https://www.elnacional.cat/ca/politica/illa-tanca-files-sanchez-carrega-contra-intents-erosionar-seu-llegat-prenem-nota_1736271_102.html`
+          ],
+          [
+            "cat",
+            "La Vanguardia",
+            `Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”`,
+            "es",
+            `https://www.lavanguardia.com/politica/20261205/11701674/armengol-inyecta-esperanza-psoe-pp-vox-tendran-enfrente-partir-cara.html`
+          ],
+          [
+            "cat",
+            "La Vanguardia",
+            `Illa trata de preservar el legado de Sánchez en Catalunya en la nueva hoja de ruta del PSOE`,
+            "es",
+            `https://www.lavanguardia.com/politica/20261205/11701715/illa-trata-preservar-legado-sanchez-catalunya-nueva-hoja-ruta-psoe.html`
+          ],
+          [
+            "cat",
+            "Nació Digital",
+            `Illa reivindica el llegat de Sánchez i reclama que el nou PSOE faci de la pluralitat d'Espanya una fortalesa`,
+            "ca",
+            `https://naciodigital.cat/politica/illa-reivindica-el-llegat-de-sanchez-i-reclama-que-el-nou-psoe-faci-de-la-pluralitat-desapnya-una-fortalesa.html`
+          ],
+          [
+            "cat",
+            "Nació Digital",
+            `El PSOE es conjura per ser «un mur de contenció» davant PP i Vox en el postsanchisme`,
+            "ca",
+            `https://naciodigital.cat/politica/el-psoe-aprova-per-unanimitat-la-comissio-gestora-presidida-per-armengol.html`
+          ],
+          [
+            "ce",
+            "Crónica Global",
+            "Illa reivindica el legado de Sánchez",
+            "es",
+            `https://cronicaglobal.elespanol.com/politica/20261205/illa-reivindica-sanchez-psoe-pluralidad-espana-fortaleza/1003742818072_0.html`
+          ],
+          [
+            "ce",
+            "El Debate",
+            `Page, increpado en Ferraz, regatea la defensa del sanchismo a la entrada al Comité Federal: «Vete al PP»`,
+            "es",
+            `https://www.eldebate.com/espana/20261205/page-increpado-ferraz-regatea-defensa-sanchismo-entrada-comite-federal-vete-pp_488962.html`
+          ],
+          [
+            "ce",
+            "El Debate",
+            `El PSOE se apropia de una frase de Lorca en el primer discurso de Armengol al frente de la gestora`,
+            "es",
+            `https://www.eldebate.com/cultura/20261205/psoe-vuelve-hacer-suyo-lorca-primer-discurso-armengol-frente-gestora_488975.html`
+          ],
+          [
+            "ce",
+            "El Debate",
+            `El Comité Federal evidencia que la mayoría del PSOE prefiere elegir un nuevo líder tras las autonómicas`,
+            "es",
+            `https://www.eldebate.com/espana/20261205/comite-federal-evidencia-mayoria-psoe-prefiere-elegir-nuevo-lider-autonomicas_489048.html`
+          ],
+          [
+            "ce",
+            "El Español",
+            `Armengol reivindica a Sánchez sin autocrítica y anuncia una oposición "de pie en pared", porque "la calle nos espera"`,
+            "es",
+            `https://www.elespanol.com/espana/politica/20261205/gestora-entierra-sanchismo-orgullo-infinito-acusa-pp-querer-destruccion-psoe-no-vamos-olvidar/1003744485191_0.html`
+          ],
+          [
+            "ce",
+            "El Español",
+            `Page y Armengol cierran la crisis con el barón más crítico: él elogia a la gestora y ella le llama "luz y faro" del PSOE`,
+            "es",
+            `https://www.elespanol.com/espana/politica/20261205/page-armengol-cierran-crisis-baron-critico-elogia-gestora-llama-luz-faro-psoe/1003744485336_0.html`
+          ],
+          [
+            "ce",
+            "El Mundo",
+            `Armengol, nueva referencia del PSOE: gestora de derrotas, experta en pactos y sin relevo en su feudo de Baleares`,
+            "es",
+            `https://www.elmundo.es/baleares/2026/12/05/6b131814e4d4d8446d8b459b.html`
+          ],
+          [
+            "ce",
+            "Europa Press",
+            `El Comité Federal del PSOE aprueba por unanimidad la comisión gestora presidida por Armengol`,
+            "es",
+            `https://www.europapress.es/nacional/noticia-comite-federal-psoe-aprueba-unanimidad-comision-gestora-presidida-armengol-20261205115100.html`
+          ],
+          [
+            "ce",
+            "Libertad Digital",
+            `Armengol debuta al frente del PSOE sin autocrítica y reivindicando el municipalismo`,
+            "es",
+            `https://www.libertaddigital.com/espana/politica/2026-12-05/armengol-debuta-al-frente-del-psoe-sin-autocritica-y-reivindicando-el-municipalismo-7502462/`
+          ],
+          [
+            "ce",
+            "Libertad Digital",
+            `La caída de Sánchez del poder deja a sus fieles sin escudo: los barones imponen aplazar el Congreso`,
+            "es",
+            `https://www.libertaddigital.com/espana/politica/2026-12-05/la-caida-de-sanchez-del-poder-deja-a-sus-fieles-sin-escudo-los-barones-imponen-aplazar-el-congreso-7502132/`
+          ],
+          [
+            "ce",
+            "The Objective",
+            `Illa aboga por construir una alternativa a PP y Vox sobre el legado de Sánchez`,
+            "es",
+            `https://theobjective.com/espana/politica/2026-12-05/illa-alternativa-pp-vox-sanchez/`
+          ],
+          [
+            "sa",
+            "20minutos",
+            `El PSOE exhibe unidad "ciega" en torno a Armengol y aboga por fechar el congreso que elegirá al relevo de Sánchez antes de Navidad`,
+            "es",
+            `https://www.20minutos.es/nacional/psoe-exhibe-unidad-ciega-torno-armengol-aboga-por-fechar-congreso-que-elegira-relevo-sanchez-antes-navidad_7070195_0.html`
+          ],
+          [
+            "sa",
+            "20minutos",
+            `La gestora del PSOE echa andar con Armengol al frente: quién es quién en la comisión de 22 miembros que pilotará a los socialistas`,
+            "es",
+            `https://www.20minutos.es/nacional/gestora-psoe-echa-andar-con-armengol-frente-quien-es-quien-comision-22-miembros-que-pilotara-los-socialistas_7070212_0.html`
+          ],
+          [
+            "sa",
+            "À Punt",
+            `El PSOE ratifica una gestora de 22 membres presidida per Francina Armengol, després de la dimissió de Pedro Sánchez`,
+            "ca",
+            `https://www.apuntmedia.es/noticies/politica/psoe-ratifica-una-gestora-22-membres-presidida-francina-armengol-despres-dimissio-pedro-sanchez_1_1913816.html`
+          ],
+          [
+            "sa",
+            "aldia.cat",
+            `El Comitè Federal del PSOE aprova per unanimitat la comissió gestora presidida per Armengol`,
+            "es",
+            `https://www.aldia.cat/espanya/noticia-comite-federal-psoe-aprova-per-unanimitat-comissio-gestora-presidida-per-armengol-20261205115626.html`
+          ],
+          [
+            "sa",
+            "aldia.cat",
+            `Illa reivindica el llegat de Sánchez i demana que el nou PSOE faci de la pluralitat d'Espanya una "fortalesa"`,
+            "es",
+            `https://www.aldia.cat/espanya/noticia-illa-reivindica-llegat-sanchez-demana-nou-psoe-faci-pluralitat-despanya-fortalesa-20261205111025.html`
+          ],
+          [
+            "sa",
+            "Ara Balears",
+            `El Comitè Federal del PSOE avala per unanimitat la gestora encapçalada per Armengol`,
+            "ca",
+            `https://www.arabalears.cat/politica/comite-federal-psoe-avala-unanimitat-gestora-encapcalada-armengol_1_5934279.html`
+          ],
+          [
+            "sa",
+            "EFE",
+            `El PSOE cierra filas en torno a Armengol y aparca el debate sobre el congreso y el líder`,
+            "es",
+            `https://efe.com/espana/2026-12-05/psoe-cierra-filas-torno-armengol-aparca-debate-congreso-lider/`
+          ],
+          [
+            "sa",
+            "EFE",
+            `Armengol promete «partirse la cara» en el PSOE y da un «gracias enorme» a Sánchez`,
+            "es",
+            `https://efe.com/espana/2026-12-05/armengol-psoe-comite-federal-gestora/`
+          ],
+          [
+            "sa",
+            "EFE",
+            `Armengol, la mujer templada y de consenso que guiará al PSOE hacia su próximo congreso`,
+            "es",
+            `https://efe.com/espana/2026-12-05/armengol-mujer-templada-consenso-guiara-psoe-hacia-proximo-congreso/`
+          ],
+          [
+            "sa",
+            "EFE",
+            `Illa pide al Comité Federal del PSOE estar unidos y construir una alternativa a PP y Vox`,
+            "es",
+            `https://efe.com/espana/2026-12-05/illa-pide-comite-federal-psoe-estar-unidos-construir-alternativa-pp-y-vox/`
+          ],
+          [
+            "sa",
+            "IB3",
+            `El Comitè Federal del PSOE elegeix Armengol com a presidenta de la gestora, per unanimitat`,
+            "ca",
+            `https://ib3.org/el-comite-federal-del-psoe-confirma-armengol-com-a-presidenta-de-la-gestora`
+          ],
+          [
+            "sa",
+            "Última Hora",
+            `Armengol se estrena al frente del PSOE y anuncia una oposición «de pie en pared»`,
+            "es",
+            `https://www.ultimahora.es/noticias/local/2026/12/05/2764383/armengo-estrena-frente-del-psoe-anuncia-oposicion-pie-pared.html`
+          ],
+          [
+            "sa",
+            "Última Hora",
+            `Milena Herrera reivindica a Armengol como garantía de consenso para pilotar la transición del PSOE`,
+            "es",
+            `https://www.ultimahora.es/noticias/local/2026/12/05/2764393/milena-herrera-reivindica-armengol-como-garantia-consenso-para-pilotar-transicion-del-psoe.html`
+          ],
+          [
+            "sa",
+            "Última Hora",
+            `El PSIB se hace con Ferraz: empieza el 'armengolato'`,
+            "es",
+            `https://www.ultimahora.es/noticias/local/2026/12/05/2764613/psib-hace-ferraz-empieza-armengolato.html`
+          ],
+          [
+            "sa",
+            "Vozpópuli",
+            `Armengol recupera el "muro" de Sánchez en su debut al frente del PSOE: "Ante lo que viene, pie en pared"`,
+            "es",
+            `https://www.vozpopuli.com/espana/armengol-recupera-el-muro-de-sanchez-en-su-debut-al-frente-del-psoe-ante-lo-que-viene-pie-en-pared.html`
+          ],
+          [
+            "sa",
+            "Vozpópuli",
+            `Las risas fingidas de Patxi López, el 'capitán' Page y la búsqueda desesperada de las cámaras: lo que no se vio del Comité Federal de Ferraz`,
+            "es",
+            `https://www.vozpopuli.com/espana/politica/las-risas-de-patxi-lopez-el-capitan-page-y-la-busqueda-de-las-camaras-lo-que-no-se-vio-del-comite-federal-de-ferraz.html`
+          ],
+          [
+            "sa",
+            "Vozpópuli",
+            `El PSOE despide a Sánchez sin ajustar cuentas internas y deja para después de mayo los debates que dividen al partido`,
+            "es",
+            `https://www.vozpopuli.com/espana/politica/el-psoe-despide-a-sanchez-sin-ajustar-cuentas-internas-y-deja-para-despues-de-mayo-los-debates-que-dividen-al-partido.html`
+          ]
+        ]
+      },
+      {
+        date: "6 des",
+        items: [
+          [
+            "ce",
+            "ABC",
+            `El PSOE cierra filas y evita hacer autocrítica para no romperse`,
+            "es",
+            `https://www.abc.es/espana/psoe-dos-semanas-fijar-fecha-relevo-sanchez-20261205155520-nt.html`
+          ],
+          [
+            "ce",
+            "El Mundo",
+            `El PSOE aceptará la fecha para la sucesión de Sánchez que decida la Gestora: "No puede haber un cierre en falso"`,
+            "es",
+            `https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html`
+          ],
+          [
+            "ce",
+            "La Razón",
+            `La primera reunión de la gestora del PSOE será el próximo miércoles`,
+            "es",
+            `https://www.larazon.es/espana/primera-reunion-gestora-psoe-sera-proximo-miercoles_202612066b14c58e3ff32874f90d6fe8.html`
+          ],
+          [
+            "ce",
+            "La Razón",
+            "El PSOE levanta un «muro» al Gobierno de PP y Vox",
+            "es",
+            `https://www.larazon.es/espana/psoe-levanta-muro-gobierno-vox_202612066b14b3a1cbdd9a279d931e5e.html`
+          ]
+        ]
+      }
+    ],
+    footerOutlets: `Mitjans seguits (29): 3Cat, Ara, El Nacional, La Vanguardia, Nació Digital, VilaWeb; 20minutos, À Punt, aldia.cat, Ara Balears, EFE, IB3, Las Provincias, Última Hora, Valencia Plaza, Vozpópuli; Cadena SER, El País, elDiario.es, RTVE; ABC, Crónica Global, El Debate, El Español, El Mundo, Europa Press, La Razón, Libertad Digital, The Objective. Peces del 3 al 6 de desembre de 2026.`,
+    es: {
+      date: "3–6 dic",
+      dateLong: "3 dic 2026",
+      headline: `Gestora de Armengol: un «muro» para los catalanes; sin autocrítica para algunos conservadores`,
+      lead: `El Comité Federal del PSOE aprobó por unanimidad el 5 de diciembre la gestora, la dirección provisional presidida por Francina Armengol que lo dirigirá hasta que elija al sucesor de Pedro Sánchez, en una fecha por fijar. La cobertura es parecida; cambia el énfasis: los catalanes destacan el muro prometido frente a PP y Vox, y algunos conservadores, la falta de autocrítica.`,
+      groups: [
+        {
+          key: "cat",
+          name: "Prensa catalana",
+          bold: `El PSOE se presenta unido y promete hacer de muro frente a PP y Vox.`,
+          text: `Destacan que Armengol antepone la oposición al futuro gobierno y aparca la sucesión (3Cat, El Nacional, Ara, Nació Digital, La Vanguardia), y que el president Illa defiende el legado de Sánchez (El Nacional, Nació Digital).`
+        },
+        {
+          key: "sa",
+          name: "Sin adscripción clara",
+          bold: `Los medios sin afiliación definida explican la gestora y el peso de los territorios.`,
+          text: `EFE y À Punt destacan la unanimidad y el calendario aparcado; IB3 y Ara Balears, el salto de Armengol; Las Provincias, que los líderes territoriales colocan a los suyos, y Vozpópuli, que el PSOE no ajusta cuentas.`
+        },
+        {
+          key: "pe",
+          name: "Progresistas estatales",
+          bold: `El PSOE cierra filas en torno a Armengol y reivindica a Sánchez.`,
+          text: `Destacan la unanimidad y que la fecha del congreso queda para la gestora (RTVE, El País, Cadena SER), y la promesa de una oposición de «pie en pared» (elDiario.es). Recogen voces autocríticas como Pilar Alegría (RTVE, elDiario.es).`
+        },
+        {
+          key: "ce",
+          name: "Conservadores estatales",
+          bold: `Los conservadores destacan quién controla la gestora y el calendario aparcado.`,
+          text: `Detallan nombres y equilibrios territoriales (Europa Press, El Debate, The Objective). Algunos ven a Armengol reivindicar a Sánchez «sin autocrítica» (Libertad Digital), y El Español, una gestora nacida bajo sospecha.`
+        }
+      ],
+      puntCec: {
+        items: [
+          {
+            bold: "Ningún lado deja fuera un tema central.",
+            text: `Tanto los progresistas como los conservadores que seguimos explican la unidad, el calendario y el legado de Sánchez en proporciones parecidas (9 y 10 medios).`
+          },
+          {
+            bold: `Casi nadie habla de los vínculos de miembros de la gestora con el caso Koldo.`,
+            text: `Solo El Español recuerda contactos de Armengol con investigados de este caso de presunta corrupción y obras adjudicadas por el departamento de Rebeca Torró a la empresa de otro investigado (1 de 19).`
+          }
+        ]
+      },
+      noQuadra: [
+        `<b>Los medios no coinciden en si ya está decidido que el congreso será después de mayo.</b> El Español lo da por hecho y Libertad Digital titula que los barones imponen el aplazamiento; la dirección del PSOE dice que no ha cambiado nada y que lo decidirá la gestora (Europa Press, El Debate, RTVE, Ara).`,
+        `<b>Los medios no coinciden en si en el Comité hubo autocrítica.</b> Según La Razón, nadie la hizo, y El Español y ABC dicen que se evita; RTVE y elDiario.es recogen que la aragonesa Pilar Alegría pide analizar la derrota, y RTVE y EFE, que el asturiano Adrián Barbón dice que el partido la hace.`,
+        `<b>Los medios no coinciden en si la gestora es mayoritariamente afín a Sánchez.</b> Europa Press ve una amplia mayoría de vocales afines y solo dos críticos; Las Provincias, El Español, Ara y Libertad Digital ven a gente de confianza de cada barón, de sensibilidades diversas.`
+      ],
+      coincideixen: [
+        `<b>El Comité Federal aprobó la gestora por unanimidad.</b> Es una dirección provisional de 22 miembros, 12 mujeres y 10 hombres según el PSOE, con un representante por federación (RTVE, Europa Press, À Punt, El Nacional).`,
+        `<b>Armengol es la primera mujer que dirige el PSOE.</b> Presidenta del Congreso y líder de los socialistas baleares, encabezará el partido hasta el congreso extraordinario, con Rebeca Torró como coordinadora (EFE, La Razón, Ara Balears, Vozpópuli).`,
+        `<b>La fecha del congreso que elegirá al sucesor queda para más adelante.</b> La gestora, con la primera reunión prevista el 9 de diciembre, debe proponerla y otro Comité Federal debe aprobarla (RTVE, El Debate, La Razón, Ara).`,
+        `<b>Armengol reivindica el legado de Sánchez y promete una oposición dura a PP y Vox.</b> En el único discurso abierto, agradeció el trabajo de Sánchez y dijo que el PSOE se plantará ante cualquier recorte de derechos (elDiario.es, El Español, Vozpópuli, Nació Digital).`
+      ],
+      preguntes: [
+        `Una gestora pactada entre todos los territorios da estabilidad. ¿Qué margen le queda para tomar decisiones que incomoden a algún barón?`,
+        `Aplazar el congreso hasta después de las municipales y autonómicas de mayo protege a los candidatos locales. ¿Qué pierde un partido que hace campaña sin un líder elegido?`,
+        `Después de una derrota, cerrar filas evita la división. ¿Cómo se puede saber si también aplaza el debate sobre qué falló?`
+      ],
+      footerOutlets: `Medios seguidos (29): 3Cat, Ara, El Nacional, La Vanguardia, Nació Digital, VilaWeb; 20minutos, À Punt, aldia.cat, Ara Balears, EFE, IB3, Las Provincias, Última Hora, Valencia Plaza, Vozpópuli; Cadena SER, El País, elDiario.es, RTVE; ABC, Crónica Global, El Debate, El Español, El Mundo, Europa Press, La Razón, Libertad Digital, The Objective. Piezas del 3 al 6 de diciembre de 2026.`
+    }
+  },
+
+  {
+    id: "S24",
+    date: "7–9 des",
+    dateLong: "7 des 2026",
+    tags: ["Política"],
+    outletsTotal: 18,
+    headline: `AfD governa un land per primer cop: el dubte és qui li va donar els cinc vots`,
+    lead: `Ulrich Siegmund, d'AfD, és des del 8 de desembre cap del govern de Saxònia-Anhalt, el primer d'extrema dreta d'un land des del 1945. Va tenir 44 vots en votació secreta, cinc més que els escons d'AfD, i va trencar el cordó sanitari que l'aïllava del poder. Els mitjans no coincideixen en qui va posar els cinc vots: la CDU del canceller Merz o el BSW, escissió d'esquerres.`,
+    groups: [
+      {
+        key: "cat",
+        name: "Premsa catalana",
+        n: 6,
+        outlets: `3Cat, Ara, El Nacional, La Vanguardia, Nació Digital, VilaWeb`,
+        bold: `Una fita històrica: l'extrema dreta torna al poder vuit dècades després.`,
+        text: `Hi sumen la caiguda del cordó sanitari, que «implosiona» segons Ara. Dels cinc vots, diuen que el vot secret no deixa saber de qui són (3Cat, Ara, El Nacional, Nació Digital), i alguns apunten al BSW (Ara, El Nacional).`
+      },
+      {
+        key: "sa",
+        name: "Sense adscripció clara",
+        n: 4,
+        outlets: "20minutos, À Punt, Diari Més, Vozpópuli",
+        bold: `Els mitjans sense adscripció clara es queden amb el resultat i amb el perfil de Siegmund.`,
+        text: `Vozpópuli diu que la identitat dels cinc diputats és una incògnita; À Punt explica la campanya de Siegmund a les xarxes; Diari Més i 20minutos donen el resultat de la votació.`
+      },
+      {
+        key: "pe",
+        name: "Progressistes estatals",
+        n: 3,
+        outlets: "El País, elDiario.es, RTVE",
+        bold: "Una prova per al «Nunca Más» alemany.",
+        text: `Recorden que els nazis van arribar al govern d'Anhalt el 1932 (RTVE) i parlen d'un abans i un després (elDiario.es). Sobre els cinc vots, un hi veu una ruptura de disciplina a la CDU (elDiario.es) i l'altre, que no es poden atribuir a cap partit (RTVE).`
+      },
+      {
+        key: "ce",
+        name: "Conservadors estatals",
+        n: 5,
+        outlets: "ABC, El Debate, El Español, El Mundo, Europa Press",
+        bold: `El focus, en els cinc vots que van fer caure el cordó sanitari.`,
+        text: `AfD arriba al poder «por cinco tránsfugas», titula ABC; es parla de deserció i de sospites sobre la CDU (El Español), i Merz nega que fossin del seu partit (El Debate). La resta destaca la fita històrica (Europa Press, El Mundo).`
+      }
+    ],
+    puntCec: {
+      items: [
+        {
+          bold: "Cap bàndol en deixa fora res de clau.",
+          text: `Progressistes i conservadors cobreixen els mateixos aspectes (8 i 6 mitjans), tot i que hi posen l'accent en llocs diferents.`
+        },
+        {
+          bold: "Gairebé ningú mira qui forma el govern de Siegmund.",
+          text: `Només elDiario.es diu que el cap de la cancelleria va militar en una organització neonazi prohibida (1 de 18).`
+        },
+        {
+          bold: "Pocs expliquen que AfD governarà sense majoria.",
+          text: `Que necessitarà suports per a lleis i pressupostos només surt a RTVE i El Nacional (2 de 18).`
+        }
+      ]
+    },
+    noQuadra: [
+      `<b>Els mitjans no coincideixen en si els cinc vots eren de la CDU.</b> elDiario.es ho dona per fet i El Español hi apunta les sospites; ABC parla de trànsfugues, sense partit. Merz ho nega i assenyala el BSW, que diu que es va abstenir (3Cat, El Nacional). Per a molts, el vot secret no ho deixa saber.`,
+      `<b>Els mitjans no coincideixen en l'etiqueta d'AfD.</b> La majoria en diu extrema dreta o ultradreta; ABC, dreta radical, i El Debate presenta Siegmund com a conservador. Els serveis d'intel·ligència del land classifiquen la branca regional del partit d'extremista de dretes (3Cat, Ara, RTVE).`
+    ],
+    coincideixen: [
+      `<b>Siegmund va necessitar dues votacions.</b> En la primera es va quedar a un vot dels 42 necessaris; en la segona en va tenir 44 (RTVE, El Nacional, elDiario.es, Nació Digital).`,
+      `<b>Almenys cinc diputats d'altres partits van votar Siegmund.</b> AfD té 39 dels 83 escons del Parlament de Saxònia-Anhalt (3Cat, Ara, RTVE, Europa Press, Vozpópuli).`,
+      `<b>Merz vol expulsar de la CDU qui col·labori amb el govern d'AfD.</b> Comença per Mike Mohring, antic líder del partit a Turíngia, que entra al govern de Siegmund (3Cat, Ara, RTVE, El Debate, El Español).`,
+      `<b>Els partits contraris a AfD no van presentar un candidat comú.</b> La CDU va presentar Tamara Zieschang, amb el suport anunciat de l'SPD i els Verds, i Die Linke, la seva pròpia candidata (RTVE, El Nacional, 3Cat).`
+    ],
+    preguntes: [
+      `Un cordó sanitari és un pacte entre partits, no una llei. Com es pot mantenir quan el partit aïllat guanya unes eleccions amb el 43,8% dels vots?`,
+      `Fins a quin punt la por de repetir eleccions pot empènyer diputats a facilitar un govern que el seu partit rebutja?`,
+      `Com canvia la lectura de la notícia si el titular parla d'extrema dreta, de dreta radical o de conservadors?`
+    ],
+    days: [
+      {
+        date: "7 des",
+        items: [
+          [
+            "pe",
+            "El País",
+            `La extrema derecha de Alemania aspira a formar su primer Gobierno frente a un cordón sanitario roto`,
+            "es",
+            `https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html`
+          ]
+        ]
+      },
+      {
+        date: "8 des",
+        items: [
+          [
+            "pe",
+            "elDiario.es",
+            `Qué significa que la ultraderecha alemana logre su primer gobierno regional desde la derrota del nazismo y el fin de la Segunda Guerra Mundial`,
+            "es",
+            `https://www.eldiario.es/internacional/significa-ultraderecha-alemana-logre-primer-gobierno-regional-derrota-nazismo-segunda-guerra-mundial_129_13722997.html`
+          ],
+          [
+            "pe",
+            "RTVE",
+            `La ultraderecha alemana logra en Sajonia-Anhalt su primer Gobierno regional desde la Segunda Guerra Mundial`,
+            "es",
+            `https://www.rtve.es/noticias/20261208/ultraderecha-alemana-poder-sajonia-anhalt-eleccion-siegmund/17348237.shtml`
+          ],
+          [
+            "pe",
+            "RTVE",
+            `Alemania ante su propio espejo: AfD llega al poder y pone a prueba los límites de su "Nunca Más"`,
+            "es",
+            `https://www.rtve.es/noticias/20261208/alemania-afd-poder-prueba-limites-historia/17348770.shtml`
+          ],
+          [
+            "cat",
+            "3Cat",
+            `L'extrema dreta alemanya governarà un land, Saxònia-Anhalt, per primer cop des de la II Guerra Mundial`,
+            "ca",
+            `https://www.3cat.cat/3catinfo/lextrema-dreta-presidira-saxonia-anhalt-el-primer-land-alemany-que-governara-des-de-la-ii-guerra-mundial/noticia/3444156/`
+          ],
+          [
+            "cat",
+            "3Cat",
+            `Protestes en diverses ciutats d'Alemanya contra el trencament del cordó sanitari a l'extrema dreta`,
+            "ca",
+            `https://www.3cat.cat/3catinfo/protestes-en-diverses-ciutats-dalemanya-contra-el-trencament-del-cordo-sanitari-a-lextrema-dreta/noticia/3444196/`
+          ],
+          [
+            "cat",
+            "Ara",
+            `El cordó sanitari implosiona a Alemanya: l’extrema dreta arriba al govern de Saxònia-Anhalt`,
+            "ca",
+            `https://www.ara.cat/internacional/candidat-l-extrema-dreta-alemanya-perd-primera-votacio-presidir-govern-saxonia-anhalt_1_5936568.html`
+          ],
+          [
+            "cat",
+            "El Nacional",
+            `L'extrema dreta arriba al poder en un estat alemany per primer cop des de la caiguda del nazisme el 1945`,
+            "ca",
+            `https://www.elnacional.cat/ca/internacional/extrema-dreta-alemanya-es-queda-vot-poder-cordo-sanitari-torna-saltar-aires_1737216_102.html`
+          ],
+          [
+            "cat",
+            "El Nacional",
+            `Qui és Ulrich Siegmund, l'ultra que ha fet caure el cordó sanitari a Alemanya`,
+            "ca",
+            `https://www.elnacional.cat/ca/internacional/qui-es-ulrich-siegmund-ultra-ha-fet-caure-cordo-sanitari-alemanya_1737342_102.html`
+          ],
+          [
+            "cat",
+            "El Nacional",
+            `Et preocupa que l'extrema dreta governi un estat a Alemanya?`,
+            "ca",
+            `https://www.elnacional.cat/ca/enquestes/preocupa-extrema-dreta-governi-estat-alemanya_1737384_102.html`
+          ],
+          [
+            "cat",
+            "El Nacional",
+            `Merz rebutja que els trànsfugues siguin de la CDU, però estudia expulsar col·laboradors del partit amb l'AfD`,
+            "ca",
+            `https://www.elnacional.cat/ca/internacional/merz-rebutja-possibilitat-vots-cdu-favor-afd-demana-alemanys-confiar-en-democracia_1737390_102.html`
+          ],
+          [
+            "cat",
+            "La Vanguardia",
+            `La ultraderecha toca poder en Alemania por primera vez desde 1945`,
+            "es",
+            `https://www.lavanguardia.com/internacional/20261208/11703167/investidura-sajonia-anhalt-ultra-siegmund-rechazado-primera-votacion-voto.html`
+          ],
+          [
+            "cat",
+            "Nació Digital",
+            `L'extrema dreta governarà per primer cop en un land alemany des de la Segona Guerra Mundial`,
+            "ca",
+            `https://naciodigital.cat/internacional/lextrema-dreta-governara-per-primer-cop-en-un-land-alemany-des-de-la-segona-guerra-mundial.html`
+          ],
+          [
+            "cat",
+            "VilaWeb",
+            `Missatges d’una supervivent de l’Holocaust, protestes i alarmes d’incendi interrompen la investidura del nou president de Saxònia-Anhalt`,
+            "ca",
+            `https://www.vilaweb.cat/noticies/videos-alarmes-dincendi-i-missatges-de-victimes-de-lholocaust-interrrompen-la-presa-de-posessio-del-nou-president-de-saxonia-anhalt/`
+          ],
+          [
+            "cat",
+            "VilaWeb",
+            `El canceller alemany assenyala la preocupació social després de l’elecció d’un govern d’extrema dreta a Saxònia-Anhalt`,
+            "ca",
+            `https://www.vilaweb.cat/noticies/el-canceller-alemany-assenyala-la-preocupacio-social-despres-de-leleccio-dun-govern-dextrema-dreta-a-saxonia-anhalt/`
+          ],
+          [
+            "ce",
+            "El Debate",
+            `Cae el cordón sanitario alemán con la AfD a las puertas de su primer Gobierno regional`,
+            "es",
+            `https://www.eldebate.com/internacional/20261208/cae-cordon-sanitario-aleman-afd-puertas-primer-gobierno-regional_489115.html`
+          ],
+          [
+            "ce",
+            "El Español",
+            `La hora de la verdad en Sajonia-Anhalt: la ultraderecha de AfD confía en gobernar con los votos de tres tránsfugas de la CDU`,
+            "es",
+            `https://www.elespanol.com/mundo/europa/20261208/hora-verdad-sajonia-anhalt-ultraderecha-afd-confia-gobernar-votos-transfugas-cdu/1003744486294_0.html`
+          ],
+          [
+            "ce",
+            "El Mundo",
+            `El fin del 'cortafuegos' en una Alemania donde pesa tanto el pasado`,
+            "es",
+            `https://www.elmundo.es/internacional/2026/12/08/6b183e9f21efa0e3038b4570.html`
+          ],
+          [
+            "ce",
+            "Europa Press",
+            `Siegmund se convierte en el primer ultraderechista al frente de un estado federado en Alemania desde 1945`,
+            "es",
+            `https://www.europapress.es/internacional/noticia-siegmund-convierte-primer-ultraderechista-frente-estado-federado-alemania-1945-20261208133516.html`
+          ],
+          [
+            "sa",
+            "20minutos",
+            `La AfD gana la votación en Sajonia-Anhalt y logra el primer gobierno regional de ultraderecha desde la II Guerra Mundial`,
+            "es",
+            `https://www.20minutos.es/nacional/candidato-ultraderechista-afd-votacion-parlamento-gobierno-sajonia-anhalt_7070732_0.html`
+          ],
+          [
+            "sa",
+            "À Punt",
+            `La ultradreta alemanya aconseguix presidir un govern regional per primera vegada des de la Segona Guerra Mundial`,
+            "ca",
+            `https://www.apuntmedia.es/noticies/mon/ultradreta-alemanya-aconseguix-presidir-un-govern-regional-primera-vegada-des-segona-guerra-mundial_1_1914287.html`
+          ],
+          [
+            "sa",
+            "Diari Més",
+            `Ulrich Siegmund, del partido de ultraderecha AfD, nuevo presidente del land alemán de Sajonia-Anhalt`,
+            "es",
+            `https://www.diarimes.com/es/actualidad/261208/ulrich-siegmund-partido-ultraderecha-afd-nuevo-presidente-land-aleman-sajonia-anhalt_246141.html`
+          ],
+          [
+            "sa",
+            "Vozpópuli",
+            `​El partido ultraderechista AfD llega por primera vez al poder en Alemania al ganar la presidencia de Sajonia-Anhalt`,
+            "es",
+            `https://www.vozpopuli.com/internacional/el-partido-ultraderechista-afd-llega-por-primera-vez-al-poder-en-alemania-al-ganar-la-presidencia-de-sajonia-anhalt.html`
+          ]
+        ]
+      },
+      {
+        date: "9 des",
+        items: [
+          [
+            "cat",
+            "La Vanguardia",
+            "Cómo frenar a la AfD o a Vox",
+            "es",
+            `https://www.lavanguardia.com/opinion/20261209/11703407/como-frenar-afd-vox.html`
+          ],
+          [
+            "ce",
+            "ABC",
+            `Terremoto político en Alemania al llegar la derecha radical de AfD al poder por cinco tránsfugas`,
+            "es",
+            `https://www.abc.es/internacional/terremoto-politico-alemania-llegar-derecha-radical-afd-20261209005856-nt.html`
+          ],
+          [
+            "ce",
+            "El Debate",
+            `Merz expulsará a miembros de la CDU con cargos en el nuevo Gobierno de Sajonia y niega sus votos en la investidura`,
+            "es",
+            `https://www.eldebate.com/internacional/20261209/merz-expulsara-miembros-cdu-cargos-nuevo-gobierno-sajonia-niega-votos-investidura_489652.html`
+          ],
+          [
+            "ce",
+            "El Español",
+            `La llegada al poder en Sajonia-Anhalt de la extrema derecha desata protestas en Alemania y temor al contagio en la UE`,
+            "es",
+            `https://www.elespanol.com/mundo/europa/20261209/llegada-poder-sajonia-anhalt-extrema-derecha-desata-protestas-alemania-temor-contagio-ue/1003744486962_0.html`
+          ]
+        ]
+      }
+    ],
+    footerOutlets: `Mitjans seguits (18): 3Cat, Ara, El Nacional, La Vanguardia, Nació Digital, VilaWeb; 20minutos, À Punt, Diari Més, Vozpópuli; El País, elDiario.es, RTVE; ABC, El Debate, El Español, El Mundo, Europa Press. Peces del 7 al 9 de desembre de 2026.`,
+    es: {
+      date: "7–9 dic",
+      dateLong: "7 dic 2026",
+      headline: `AfD gobierna un land por primera vez: la duda es quién le dio los cinco votos`,
+      lead: `Ulrich Siegmund, de AfD, es desde el 8 de diciembre jefe del gobierno de Sajonia-Anhalt, el primero de extrema derecha de un land desde 1945. Logró 44 votos en voto secreto, cinco más que los escaños de AfD, y rompió el cordón sanitario que la aislaba del poder. Los medios discrepan en quién puso los cinco votos: la CDU del canciller Merz o el BSW, escisión izquierdista.`,
+      groups: [
+        {
+          key: "cat",
+          name: "Prensa catalana",
+          bold: `Un hito histórico: la extrema derecha vuelve al poder ocho décadas después.`,
+          text: `Suman la caída del cordón sanitario, que «implosiona» según Ara. De los cinco votos, dicen que el voto secreto no deja saber de quién son (3Cat, Ara, El Nacional, Nació Digital), y algunos apuntan al BSW (Ara, El Nacional).`
+        },
+        {
+          key: "sa",
+          name: "Sin adscripción clara",
+          bold: `Los medios sin afiliación definida se quedan con el resultado y con el perfil de Siegmund.`,
+          text: `Vozpópuli dice que la identidad de los cinco diputados es una incógnita; À Punt explica la campaña de Siegmund en las redes; Diari Més y 20minutos dan el resultado de la votación.`
+        },
+        {
+          key: "pe",
+          name: "Progresistas estatales",
+          bold: "Una prueba para el «Nunca Más» alemán.",
+          text: `Recuerdan que los nazis llegaron al gobierno de Anhalt en 1932 (RTVE) y hablan de un antes y un después (elDiario.es). Sobre los cinco votos, uno ve una ruptura de disciplina en la CDU (elDiario.es) y el otro, que no se pueden atribuir a ningún partido (RTVE).`
+        },
+        {
+          key: "ce",
+          name: "Conservadores estatales",
+          bold: `El foco, en los cinco votos que hicieron caer el cordón sanitario.`,
+          text: `AfD llega al poder «por cinco tránsfugas», titula ABC; se habla de deserción y de sospechas sobre la CDU (El Español), y Merz niega que fueran de su partido (El Debate). El resto destaca el hito histórico (Europa Press, El Mundo).`
+        }
+      ],
+      puntCec: {
+        items: [
+          {
+            bold: "Ningún bando deja fuera nada clave.",
+            text: `Progresistas y conservadores cubren los mismos aspectos (8 y 6 medios), aunque ponen el acento en lugares distintos.`
+          },
+          {
+            bold: "Casi nadie mira quién forma el gobierno de Siegmund.",
+            text: `Solo elDiario.es dice que el jefe de la cancillería militó en una organización neonazi prohibida (1 de 18).`
+          },
+          {
+            bold: "Pocos explican que AfD gobernará sin mayoría.",
+            text: `Que necesitará apoyos para leyes y presupuestos solo aparece en RTVE y El Nacional (2 de 18).`
+          }
+        ]
+      },
+      noQuadra: [
+        `<b>Los medios no coinciden en si los cinco votos eran de la CDU.</b> elDiario.es lo da por hecho y El Español apunta ahí las sospechas; ABC habla de tránsfugas, sin partido. Merz lo niega y señala al BSW, que dice que se abstuvo (3Cat, El Nacional). Para muchos, el voto secreto no permite saberlo.`,
+        `<b>Los medios no coinciden en la etiqueta de AfD.</b> La mayoría habla de extrema derecha o ultraderecha; ABC, de derecha radical, y El Debate presenta a Siegmund como conservador. Los servicios de inteligencia del land clasifican la rama regional del partido de extremista de derechas (3Cat, Ara, RTVE).`
+      ],
+      coincideixen: [
+        `<b>Siegmund necesitó dos votaciones.</b> En la primera se quedó a un voto de los 42 necesarios; en la segunda obtuvo 44 (RTVE, El Nacional, elDiario.es, Nació Digital).`,
+        `<b>Al menos cinco diputados de otros partidos votaron a Siegmund.</b> AfD tiene 39 de los 83 escaños del Parlamento de Sajonia-Anhalt (3Cat, Ara, RTVE, Europa Press, Vozpópuli).`,
+        `<b>Merz quiere expulsar de la CDU a quien colabore con el gobierno de AfD.</b> Empieza por Mike Mohring, antiguo líder del partido en Turingia, que entra en el gobierno de Siegmund (3Cat, Ara, RTVE, El Debate, El Español).`,
+        `<b>Los partidos contrarios a AfD no presentaron un candidato común.</b> La CDU presentó a Tamara Zieschang, con el apoyo anunciado del SPD y los Verdes, y Die Linke, a su propia candidata (RTVE, El Nacional, 3Cat).`
+      ],
+      preguntes: [
+        `Un cordón sanitario es un pacto entre partidos, no una ley. ¿Cómo se puede mantener cuando el partido aislado gana unas elecciones con el 43,8% de los votos?`,
+        `¿Hasta qué punto el miedo a repetir elecciones puede empujar a diputados a facilitar un gobierno que su partido rechaza?`,
+        `¿Cómo cambia la lectura de la noticia si el titular habla de extrema derecha, de derecha radical o de conservadores?`
+      ],
+      footerOutlets: `Medios seguidos (18): 3Cat, Ara, El Nacional, La Vanguardia, Nació Digital, VilaWeb; 20minutos, À Punt, Diari Més, Vozpópuli; El País, elDiario.es, RTVE; ABC, El Debate, El Español, El Mundo, Europa Press. Piezas del 7 al 9 de diciembre de 2026.`
     }
   }
 ];
